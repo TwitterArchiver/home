@@ -2,44 +2,62 @@
   "repo": "RogerDisboard",
   "account": "RogerDisboard",
   "source": "https://twitterarchiver.github.io/RogerDisboard/accounts/RogerDisboard/wayback_snapshots/index.json",
-  "etag": "\"6a73f17f-39422f\"",
-  "bytes": 3752495,
-  "generated": "2026-08-08T06:30:11Z",
+  "etag": "\"6b0f1cfd-3f399a\"",
+  "bytes": 4143514,
+  "generated": "2026-12-06T15:25:06Z",
   "range": true,
-  "total": 4638,
+  "total": 5080,
   "months": {
-    "2026-07": {
+    "2026-11": {
       "offset": 1,
+      "length": 372056,
+      "count": 422,
+      "hash": "b994bfb7f121b4e5"
+    },
+    "2026-10": {
+      "offset": 372058,
+      "length": 16631,
+      "count": 18,
+      "hash": "e0dd878a7f47d297"
+    },
+    "2026-09": {
+      "offset": 388690,
+      "length": 2329,
+      "count": 2,
+      "hash": "f1e449ada0cbfc4c"
+    },
+    "2026-07": {
+      "offset": 391020,
       "length": 785,
       "count": 1,
       "hash": "83a787b2f3a10254"
     },
     "2026-06": {
-      "offset": 787,
+      "offset": 391806,
       "length": 1079618,
       "count": 1338,
       "hash": "fdb59ce975f5a2ea"
     },
     "2026-05": {
-      "offset": 1080406,
+      "offset": 1471425,
       "length": 1879221,
       "count": 2320,
       "hash": "bdfaad09c8df4769"
     },
     "2026-04": {
-      "offset": 2959628,
+      "offset": 3350647,
       "length": 748153,
       "count": 928,
       "hash": "fd62bd4b30509a8f"
     },
     "2026-03": {
-      "offset": 3707782,
+      "offset": 4098801,
       "length": 43899,
       "count": 50,
       "hash": "2776fd2c473d4fc0"
     },
     "2022-06": {
-      "offset": 3751682,
+      "offset": 4142701,
       "length": 812,
       "count": 1,
       "hash": "1cb5034045bb7668"

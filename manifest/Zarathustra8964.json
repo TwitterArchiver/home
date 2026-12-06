@@ -2,32 +2,44 @@
   "repo": "Zarathustra8964",
   "account": "Zarathustra8964",
   "source": "https://twitterarchiver.github.io/Zarathustra8964/accounts/Zarathustra8964/wayback_snapshots/index.json",
-  "etag": "\"6ac41a73-2298c\"",
-  "bytes": 141708,
-  "generated": "2026-10-11T12:28:03Z",
+  "etag": "\"6b13e8bc-3d96a\"",
+  "bytes": 252266,
+  "generated": "2026-12-06T15:25:40Z",
   "range": true,
-  "total": 167,
+  "total": 295,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
+      "length": 42867,
+      "count": 50,
+      "hash": "6a35244d2bdb877f"
+    },
+    "2026-10": {
+      "offset": 42869,
+      "length": 67689,
+      "count": 78,
+      "hash": "00be106041d1e36e"
+    },
+    "2026-09": {
+      "offset": 110559,
       "length": 21237,
       "count": 26,
       "hash": "1f0fb4e39cf8a4e4"
     },
     "2026-07": {
-      "offset": 21239,
+      "offset": 131797,
       "length": 45439,
       "count": 54,
       "hash": "1db061486a7be034"
     },
     "2026-06": {
-      "offset": 66679,
+      "offset": 177237,
       "length": 55409,
       "count": 62,
       "hash": "40084ca37b157f4f"
     },
     "2026-05": {
-      "offset": 122089,
+      "offset": 232647,
       "length": 19618,
       "count": 25,
       "hash": "70dc024fa69fced7"

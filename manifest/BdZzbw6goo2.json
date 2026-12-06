@@ -2,50 +2,62 @@
   "repo": "BdZzbw6goo2",
   "account": "BdZzbw6goo2",
   "source": "https://twitterarchiver.github.io/BdZzbw6goo2/accounts/BdZzbw6goo2/wayback_snapshots/index.json",
-  "etag": "\"6ab8080b-f73f3\"",
-  "bytes": 1012723,
-  "generated": "2026-09-27T11:39:36Z",
+  "etag": "\"6b0da17c-10b0ed\"",
+  "bytes": 1093869,
+  "generated": "2026-12-06T15:23:57Z",
   "range": true,
-  "total": 1173,
+  "total": 1262,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
-      "length": 12105,
-      "count": 14,
-      "hash": "10376d49045af07a"
+      "length": 55296,
+      "count": 62,
+      "hash": "d52a8a6c53130f00"
+    },
+    "2026-10": {
+      "offset": 55298,
+      "length": 24213,
+      "count": 25,
+      "hash": "d958cb3280324686"
+    },
+    "2026-09": {
+      "offset": 79512,
+      "length": 13740,
+      "count": 16,
+      "hash": "73747c790adef5a5"
     },
     "2026-07": {
-      "offset": 12107,
+      "offset": 93253,
       "length": 43062,
       "count": 49,
       "hash": "4dd68ce78eff0df3"
     },
     "2026-06": {
-      "offset": 55170,
+      "offset": 136316,
       "length": 64899,
       "count": 74,
       "hash": "e1854bd58a6dd500"
     },
     "2026-05": {
-      "offset": 120070,
+      "offset": 201216,
       "length": 107325,
       "count": 124,
       "hash": "f990110d1965e29f"
     },
     "2026-04": {
-      "offset": 227396,
+      "offset": 308542,
       "length": 445145,
       "count": 513,
       "hash": "def14481f7048c0e"
     },
     "2026-03": {
-      "offset": 672542,
+      "offset": 753688,
       "length": 338234,
       "count": 397,
       "hash": "0c0c62bbf8dfc70a"
     },
     "2026-02": {
-      "offset": 1010777,
+      "offset": 1091923,
       "length": 1945,
       "count": 2,
       "hash": "4267c8d945ebd1bb"

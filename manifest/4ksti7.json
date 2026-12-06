@@ -2,47 +2,65 @@
   "repo": "4ksti7",
   "account": "4ksti7",
   "source": "https://twitterarchiver.github.io/4ksti7/accounts/4ksti7/wayback_snapshots/index.json",
-  "etag": "\"6ad31b43-b85a0\"",
-  "bytes": 755104,
-  "generated": "2026-10-18T10:34:59Z",
+  "etag": "\"6b0d9518-f08fd\"",
+  "bytes": 985341,
+  "generated": "2026-12-06T15:23:39Z",
   "range": true,
-  "total": 914,
+  "total": 1184,
   "months": {
-    "2026-10": {
+    "2026-11": {
       "offset": 1,
-      "length": 35148,
-      "count": 41,
-      "hash": "11284e3ca9641734"
+      "length": 179561,
+      "count": 208,
+      "hash": "4a9867d442df50bf"
+    },
+    "2026-10": {
+      "offset": 179563,
+      "length": 84483,
+      "count": 101,
+      "hash": "f7f319bf15cd5a27"
     },
     "2026-09": {
-      "offset": 35150,
+      "offset": 264047,
       "length": 132399,
       "count": 165,
       "hash": "64705c6053a02849"
     },
     "2026-08": {
-      "offset": 167550,
+      "offset": 396447,
       "length": 307805,
       "count": 371,
       "hash": "b0d5fcddf1c32a19"
     },
     "2026-07": {
-      "offset": 475356,
+      "offset": 704253,
       "length": 278620,
       "count": 335,
       "hash": "222e163c40e8aac7"
     },
     "2025-09": {
-      "offset": 753977,
+      "offset": 982874,
       "length": 457,
       "count": 1,
       "hash": "3ae736659eafd63c"
     },
     "2024-12": {
-      "offset": 754435,
+      "offset": 983332,
       "length": 668,
       "count": 1,
       "hash": "f20bedb86d51e8a3"
+    },
+    "2016-06": {
+      "offset": 984001,
+      "length": 496,
+      "count": 1,
+      "hash": "950a861b66730b54"
+    },
+    "2012-12": {
+      "offset": 984498,
+      "length": 842,
+      "count": 1,
+      "hash": "4f05464b14e48d31"
     }
   }
 }

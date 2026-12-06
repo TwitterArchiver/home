@@ -2,56 +2,86 @@
   "repo": "_Axer1a",
   "account": "_Axer1a",
   "source": "https://twitterarchiver.github.io/_Axer1a/accounts/_Axer1a/wayback_snapshots/index.json",
-  "etag": "\"6ac41abf-d4f64\"",
-  "bytes": 872292,
-  "generated": "2026-10-11T12:28:03Z",
+  "etag": "\"6b13eadc-169b6e\"",
+  "bytes": 1481582,
+  "generated": "2026-12-06T15:25:41Z",
   "range": true,
-  "total": 1052,
+  "total": 1798,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 33968,
-      "count": 41,
-      "hash": "dcb803f5c45b7550"
+      "length": 48904,
+      "count": 60,
+      "hash": "c457ad92219e1e51"
+    },
+    "2026-11": {
+      "offset": 48906,
+      "length": 217247,
+      "count": 264,
+      "hash": "e8c4d56f06af0be2"
+    },
+    "2026-10": {
+      "offset": 266154,
+      "length": 372120,
+      "count": 456,
+      "hash": "041390efa206752b"
     },
     "2026-09": {
-      "offset": 33970,
-      "length": 206805,
-      "count": 252,
-      "hash": "4aace4eb0abf67e6"
+      "offset": 638275,
+      "length": 209891,
+      "count": 256,
+      "hash": "05a02800759da1fc"
     },
     "2026-08": {
-      "offset": 240776,
+      "offset": 848167,
       "length": 318093,
       "count": 377,
       "hash": "0437d7a5dc72c78d"
     },
     "2026-07": {
-      "offset": 558870,
+      "offset": 1166261,
       "length": 277821,
       "count": 339,
       "hash": "f681d369b20a941b"
     },
     "2026-06": {
-      "offset": 836692,
+      "offset": 1444083,
       "length": 33234,
       "count": 40,
       "hash": "d59976895dc1b903"
     },
+    "2026-05": {
+      "offset": 1477318,
+      "length": 636,
+      "count": 1,
+      "hash": "aca23bd9cc9634fa"
+    },
     "2026-02": {
-      "offset": 869927,
+      "offset": 1477955,
       "length": 1144,
       "count": 1,
       "hash": "ccef4e81e9584a41"
     },
     "2025-01": {
-      "offset": 871072,
+      "offset": 1479100,
       "length": 740,
       "count": 1,
       "hash": "f7d4f90c52350641"
     },
+    "2024-12": {
+      "offset": 1479841,
+      "length": 695,
+      "count": 1,
+      "hash": "2b11e960521442a7"
+    },
+    "2024-07": {
+      "offset": 1480537,
+      "length": 565,
+      "count": 1,
+      "hash": "79892f1980ce400d"
+    },
     "2023-01": {
-      "offset": 871813,
+      "offset": 1481103,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"

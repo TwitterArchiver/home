@@ -2,62 +2,74 @@
   "repo": "Semp1trnal_2345",
   "account": "Semp1trnal_2345",
   "source": "https://twitterarchiver.github.io/Semp1trnal_2345/accounts/Semp1trnal_2345/wayback_snapshots/index.json",
-  "etag": "\"6ac0bc04-3f68c9\"",
-  "bytes": 4155593,
-  "generated": "2026-10-04T11:59:02Z",
+  "etag": "\"6b10104d-4e2f12\"",
+  "bytes": 5123858,
+  "generated": "2026-12-06T15:25:11Z",
   "range": true,
-  "total": 5108,
+  "total": 6314,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 30536,
-      "count": 40,
-      "hash": "d2ddbb33db8642e5"
+      "length": 5164,
+      "count": 7,
+      "hash": "b41630451a19903a"
+    },
+    "2026-11": {
+      "offset": 5166,
+      "length": 425605,
+      "count": 536,
+      "hash": "5fb692238ba049df"
+    },
+    "2026-10": {
+      "offset": 430772,
+      "length": 558641,
+      "count": 691,
+      "hash": "13c990b41799c9b2"
     },
     "2026-09": {
-      "offset": 30538,
-      "length": 720090,
-      "count": 874,
-      "hash": "b2aeec062ea1ac6f"
+      "offset": 989414,
+      "length": 729479,
+      "count": 886,
+      "hash": "2a81e37644636ce1"
     },
     "2026-08": {
-      "offset": 750629,
+      "offset": 1718894,
       "length": 563027,
       "count": 673,
       "hash": "3562140afda426bc"
     },
     "2026-07": {
-      "offset": 1313657,
+      "offset": 2281922,
       "length": 663183,
       "count": 804,
       "hash": "25ae0094c6c19690"
     },
     "2026-06": {
-      "offset": 1976841,
+      "offset": 2945106,
       "length": 577784,
       "count": 702,
       "hash": "8d8afb1a1a3a7d5d"
     },
     "2026-05": {
-      "offset": 2554626,
+      "offset": 3522891,
       "length": 532759,
       "count": 641,
       "hash": "208bda31541226f0"
     },
     "2026-04": {
-      "offset": 3087386,
+      "offset": 4055651,
       "length": 510529,
       "count": 650,
       "hash": "55c166e779d3a534"
     },
     "2026-03": {
-      "offset": 3597916,
+      "offset": 4566181,
       "length": 556718,
       "count": 723,
       "hash": "8f58bed6798d5705"
     },
     "2025-11": {
-      "offset": 4154635,
+      "offset": 5122900,
       "length": 957,
       "count": 1,
       "hash": "11eb76c78b7124a2"

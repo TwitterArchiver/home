@@ -2,44 +2,44 @@
   "repo": "_zz_h_dd_",
   "account": "_zz_h_dd_",
   "source": "https://twitterarchiver.github.io/_zz_h_dd_/accounts/_zz_h_dd_/wayback_snapshots/index.json",
-  "etag": "\"6ac4b9aa-1ba65c\"",
-  "bytes": 1812060,
-  "generated": "2026-10-11T12:28:05Z",
+  "etag": "\"6b13ec69-1ba71f\"",
+  "bytes": 1812255,
+  "generated": "2026-12-06T15:25:43Z",
   "range": true,
   "total": 2130,
   "months": {
     "2026-08": {
       "offset": 1,
-      "length": 1072221,
+      "length": 1072416,
       "count": 1224,
-      "hash": "19c9794a95177b98"
+      "hash": "8565ebcffcf74b09"
     },
     "2026-07": {
-      "offset": 1072223,
+      "offset": 1072418,
       "length": 734389,
       "count": 900,
       "hash": "b86b28552cd3bc1a"
     },
     "2026-06": {
-      "offset": 1806613,
+      "offset": 1806808,
       "length": 1991,
       "count": 2,
       "hash": "35400f059a57c16e"
     },
     "2026-05": {
-      "offset": 1808605,
+      "offset": 1808800,
       "length": 1680,
       "count": 2,
       "hash": "72f8ea8c26399c8d"
     },
     "2026-04": {
-      "offset": 1810286,
+      "offset": 1810481,
       "length": 1188,
       "count": 1,
       "hash": "4e83884052b3f8ac"
     },
     "2025-05": {
-      "offset": 1811475,
+      "offset": 1811670,
       "length": 584,
       "count": 1,
       "hash": "8dc3616294bc9f95"

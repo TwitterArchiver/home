@@ -2,74 +2,80 @@
   "repo": "AacerF59616",
   "account": "AacerF59616",
   "source": "https://twitterarchiver.github.io/AacerF59616/accounts/AacerF59616/wayback_snapshots/index.json",
-  "etag": "\"6ad32207-563a62\"",
-  "bytes": 5651042,
-  "generated": "2026-10-18T10:35:08Z",
+  "etag": "\"6b0d9fa0-6be0f5\"",
+  "bytes": 7069941,
+  "generated": "2026-12-06T15:23:49Z",
   "range": true,
-  "total": 5818,
+  "total": 7025,
   "months": {
-    "2026-10": {
+    "2026-11": {
       "offset": 1,
-      "length": 473334,
-      "count": 417,
-      "hash": "0c821eb673a15fdb"
+      "length": 762730,
+      "count": 649,
+      "hash": "3e634f5eea9e7e0c"
+    },
+    "2026-10": {
+      "offset": 762732,
+      "length": 1122440,
+      "count": 970,
+      "hash": "e9c3d9fada9d4103"
     },
     "2026-09": {
-      "offset": 473336,
-      "length": 1253431,
-      "count": 1117,
-      "hash": "e2f41f3a16f14023"
+      "offset": 1885173,
+      "length": 1258909,
+      "count": 1121,
+      "hash": "708b18a08f97315b"
     },
     "2026-08": {
-      "offset": 1726768,
-      "length": 1901428,
-      "count": 1956,
-      "hash": "d01116e7c1a21ed5"
+      "offset": 3144083,
+      "length": 1902817,
+      "count": 1957,
+      "hash": "d70bcdddba73e082"
     },
     "2026-07": {
-      "offset": 3628197,
-      "length": 950604,
+      "offset": 5046901,
+      "length": 950799,
       "count": 1019,
-      "hash": "63d633edb7962649"
+      "hash": "5fba58a65854a8cb"
     },
     "2026-06": {
-      "offset": 4578802,
+      "offset": 5997701,
       "length": 1047050,
       "count": 1283,
       "hash": "1742c3f540aabbf2"
     },
     "2026-05": {
-      "offset": 5625853,
+      "offset": 7044752,
       "length": 1099,
       "count": 2,
       "hash": "56761adcfc71ebf3"
     },
     "2026-04": {
-      "offset": 5626953,
+      "offset": 7045852,
       "length": 757,
       "count": 1,
       "hash": "365557c2d483a307"
     },
     "2026-01": {
-      "offset": 5627711,
+      "offset": 7046610,
       "length": 728,
       "count": 1,
       "hash": "2ec4ea96152e29cc"
     },
     "2025-12": {
-      "offset": 5628440,
+      "offset": 7047339,
       "length": 20209,
       "count": 19,
       "hash": "2365d0fe42cc5cd1"
     },
     "2025-08": {
-      "offset": 5648650,
+      "offset": 7067549,
       "length": 636,
       "count": 1,
       "hash": "e87cd1fb0a09ccfb"
     },
     "2025-07": {
-      "offset": 5649287,
+      "offset": 7068186,
       "length": 1754,
       "count": 2,
       "hash": "d79edf9f5952e996"

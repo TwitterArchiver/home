@@ -2,20 +2,20 @@
   "repo": "badapple7788",
   "account": "badapple7788",
   "source": "https://twitterarchiver.github.io/badapple7788/accounts/badapple7788/wayback_snapshots/index.json",
-  "etag": "\"6ac54e8a-6e325\"",
-  "bytes": 451365,
-  "generated": "2026-10-11T12:28:12Z",
+  "etag": "\"6b1536d0-6e3a7\"",
+  "bytes": 451495,
+  "generated": "2026-12-06T15:25:54Z",
   "range": true,
   "total": 535,
   "months": {
     "2026-08": {
       "offset": 1,
-      "length": 161927,
+      "length": 162057,
       "count": 190,
-      "hash": "030a22a78c1e2e46"
+      "hash": "f88e4922caca1398"
     },
     "2026-07": {
-      "offset": 161929,
+      "offset": 162059,
       "length": 289435,
       "count": 345,
       "hash": "4b3aa1f7c7625289"

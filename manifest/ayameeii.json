@@ -2,9 +2,9 @@
   "repo": "ayameeii",
   "account": "ayameeii",
   "source": "https://twitterarchiver.github.io/ayameeii/accounts/ayameeii/wayback_snapshots/index.json",
-  "etag": "\"6ac55c03-69c71e\"",
-  "bytes": 6932254,
-  "generated": "2026-10-11T12:28:15Z",
+  "etag": "\"6b15424d-69c823\"",
+  "bytes": 6932515,
+  "generated": "2026-12-06T15:25:55Z",
   "range": true,
   "total": 8890,
   "months": {
@@ -46,72 +46,72 @@
     },
     "2026-03": {
       "offset": 2473155,
-      "length": 845767,
+      "length": 845898,
       "count": 1045,
-      "hash": "da43b80c5e4b0288"
+      "hash": "5b81e2b983b591ed"
     },
     "2026-02": {
-      "offset": 3318923,
+      "offset": 3319054,
       "length": 439353,
       "count": 575,
       "hash": "9835877a4b18ee72"
     },
     "2026-01": {
-      "offset": 3758277,
+      "offset": 3758408,
       "length": 480348,
       "count": 624,
       "hash": "2e51da003544b2e7"
     },
     "2025-12": {
-      "offset": 4238626,
+      "offset": 4238757,
       "length": 699005,
       "count": 940,
       "hash": "aa27b3097de150cf"
     },
     "2025-11": {
-      "offset": 4937632,
-      "length": 1127873,
+      "offset": 4937763,
+      "length": 1127938,
       "count": 1515,
-      "hash": "34987103d80e73ba"
+      "hash": "168fb9286e4df4a9"
     },
     "2025-10": {
-      "offset": 6065506,
-      "length": 760778,
+      "offset": 6065702,
+      "length": 760843,
       "count": 1003,
-      "hash": "f465e99690bbc676"
+      "hash": "e79c06afed683899"
     },
     "2025-09": {
-      "offset": 6826285,
+      "offset": 6826546,
       "length": 91851,
       "count": 119,
       "hash": "fe9a68abf9fa66b9"
     },
     "2025-08": {
-      "offset": 6918137,
+      "offset": 6918398,
       "length": 752,
       "count": 1,
       "hash": "17c01b9f4106a9e2"
     },
     "2025-07": {
-      "offset": 6918890,
+      "offset": 6919151,
       "length": 964,
       "count": 1,
       "hash": "b1d1470714384968"
     },
     "2025-06": {
-      "offset": 6919855,
+      "offset": 6920116,
       "length": 1688,
       "count": 2,
       "hash": "f56340325935c43a"
     },
     "2025-03": {
-      "offset": 6921544,
+      "offset": 6921805,
       "length": 8538,
       "count": 11,
       "hash": "7add96950e1489c0"
     },
     "2025-02": {
-      "offset": 6930083,
+      "offset": 6930344,
       "length": 2170,
       "count": 3,
       "hash": "f281915e89c1c7dc"

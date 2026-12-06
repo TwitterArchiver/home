@@ -2,125 +2,143 @@
   "repo": "Sorcerer198964",
   "account": "Sorcerer198964",
   "source": "https://twitterarchiver.github.io/Sorcerer198964/accounts/Sorcerer198964/wayback_snapshots/index.json",
-  "etag": "\"6ac145b5-714cd1\"",
-  "bytes": 7425233,
-  "generated": "2026-10-04T11:59:09Z",
+  "etag": "\"6b10140b-91c7f8\"",
+  "bytes": 9553912,
+  "generated": "2026-12-06T15:25:16Z",
   "range": true,
-  "total": 7756,
+  "total": 9996,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 56254,
-      "count": 61,
-      "hash": "2e97f85e651e02a7"
+      "length": 7359,
+      "count": 8,
+      "hash": "b925ca4d4d2a8a73"
+    },
+    "2026-11": {
+      "offset": 7361,
+      "length": 1427226,
+      "count": 1499,
+      "hash": "b4c27362f4a6f857"
+    },
+    "2026-10": {
+      "offset": 1434588,
+      "length": 739358,
+      "count": 782,
+      "hash": "a947b6fa70d06d64"
     },
     "2026-09": {
-      "offset": 56256,
-      "length": 928985,
-      "count": 987,
-      "hash": "660c8da37b7ee127"
+      "offset": 2173947,
+      "length": 937042,
+      "count": 996,
+      "hash": "e0a5a01229d0a75a"
     },
     "2026-08": {
-      "offset": 985242,
-      "length": 1424253,
-      "count": 1487,
-      "hash": "72b987fbe3b799a8"
+      "offset": 3110990,
+      "length": 1425273,
+      "count": 1488,
+      "hash": "88741920fa7b43ca"
     },
     "2026-07": {
-      "offset": 2409496,
-      "length": 783612,
-      "count": 812,
-      "hash": "2496699991c9d28f"
+      "offset": 4536264,
+      "length": 784120,
+      "count": 813,
+      "hash": "c832094f55d25bfb"
     },
     "2026-06": {
-      "offset": 3193109,
+      "offset": 5320385,
       "length": 1136860,
       "count": 1168,
       "hash": "9234293c96820f61"
     },
     "2026-05": {
-      "offset": 4329970,
+      "offset": 6457246,
       "length": 1752532,
       "count": 1832,
       "hash": "ec3a9267f7c91487"
     },
     "2026-04": {
-      "offset": 6082503,
-      "length": 1330648,
+      "offset": 8209779,
+      "length": 1330713,
       "count": 1395,
-      "hash": "e82ebeee3a6e05ed"
+      "hash": "e32788efdf4ffa88"
     },
     "2026-03": {
-      "offset": 7413152,
+      "offset": 9540493,
       "length": 2528,
       "count": 2,
       "hash": "023979a45589723c"
     },
     "2026-02": {
-      "offset": 7415681,
+      "offset": 9543022,
       "length": 504,
       "count": 1,
       "hash": "b55c2db4b770f054"
     },
     "2026-01": {
-      "offset": 7416186,
+      "offset": 9543527,
       "length": 1246,
       "count": 1,
       "hash": "f8c011a5b0fcec8b"
     },
     "2025-10": {
-      "offset": 7417433,
+      "offset": 9544774,
       "length": 1824,
       "count": 2,
       "hash": "48dcee8bab1d39e8"
     },
     "2025-07": {
-      "offset": 7419258,
+      "offset": 9546599,
       "length": 946,
       "count": 1,
       "hash": "8d7cbd47b7534910"
     },
     "2025-04": {
-      "offset": 7420205,
+      "offset": 9547546,
       "length": 1248,
       "count": 1,
       "hash": "bbc1e7960890d663"
     },
     "2025-03": {
-      "offset": 7421454,
+      "offset": 9548795,
       "length": 1164,
       "count": 1,
       "hash": "fd5c944d999b78c2"
     },
     "2023-08": {
-      "offset": 7422619,
+      "offset": 9549960,
       "length": 497,
       "count": 1,
       "hash": "f26c82c71092c5cc"
     },
     "2023-07": {
-      "offset": 7423117,
+      "offset": 9550458,
       "length": 477,
       "count": 1,
       "hash": "d9c632d4354ea777"
     },
     "2023-01": {
-      "offset": 7423595,
+      "offset": 9550936,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"
     },
     "2022-11": {
-      "offset": 7424074,
+      "offset": 9551415,
       "length": 566,
       "count": 1,
       "hash": "ec68f7de9bc8bd0f"
     },
     "2022-03": {
-      "offset": 7424641,
+      "offset": 9551982,
       "length": 591,
       "count": 1,
       "hash": "bab3807f8f0a8f0a"
+    },
+    "2021-06": {
+      "offset": 9552574,
+      "length": 1337,
+      "count": 1,
+      "hash": "325c2ba5423866e3"
     }
   }
 }

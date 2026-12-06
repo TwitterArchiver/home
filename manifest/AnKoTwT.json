@@ -2,11 +2,11 @@
   "repo": "AnKoTwT",
   "account": "AnKoTwT",
   "source": "https://twitterarchiver.github.io/AnKoTwT/accounts/AnKoTwT/wayback_snapshots/index.json",
-  "etag": "\"6ad3af55-3ca0fe\"",
-  "bytes": 3973374,
-  "generated": "2026-10-18T10:35:19Z",
+  "etag": "\"6b0da296-41f89d\"",
+  "bytes": 4323485,
+  "generated": "2026-12-06T15:23:53Z",
   "range": true,
-  "total": 4754,
+  "total": 5159,
   "months": {
     "unknown": {
       "offset": 1,
@@ -14,128 +14,134 @@
       "count": 1,
       "hash": "367eb9268b1bff4b"
     },
-    "2026-10": {
+    "2026-11": {
       "offset": 914,
-      "length": 26896,
-      "count": 33,
-      "hash": "ddf0f1aa0b53864d"
+      "length": 179086,
+      "count": 201,
+      "hash": "89af04d070a5480a"
+    },
+    "2026-10": {
+      "offset": 180001,
+      "length": 196143,
+      "count": 235,
+      "hash": "da87c29450f1b907"
     },
     "2026-09": {
-      "offset": 27811,
+      "offset": 376145,
       "length": 200399,
       "count": 229,
       "hash": "00467f32586fda59"
     },
     "2026-08": {
-      "offset": 228211,
-      "length": 221885,
-      "count": 251,
-      "hash": "2da04ca95641f2c5"
+      "offset": 576545,
+      "length": 223555,
+      "count": 253,
+      "hash": "d3b07be3e7574a81"
     },
     "2026-07": {
-      "offset": 450097,
+      "offset": 800101,
       "length": 361712,
       "count": 409,
       "hash": "2e299744aff156e6"
     },
     "2026-06": {
-      "offset": 811810,
+      "offset": 1161814,
       "length": 285732,
       "count": 339,
       "hash": "a6c1e59b695fa323"
     },
     "2026-05": {
-      "offset": 1097543,
+      "offset": 1447547,
       "length": 220838,
       "count": 251,
       "hash": "43a4797252ef161c"
     },
     "2026-04": {
-      "offset": 1318382,
+      "offset": 1668386,
       "length": 537503,
       "count": 645,
       "hash": "4e54840063dede8d"
     },
     "2026-03": {
-      "offset": 1855886,
-      "length": 299806,
+      "offset": 2205890,
+      "length": 299871,
       "count": 355,
-      "hash": "53ed4d41406637c1"
+      "hash": "cb1ccf669fdcb477"
     },
     "2026-02": {
-      "offset": 2155693,
+      "offset": 2505762,
       "length": 89265,
       "count": 107,
       "hash": "a08dcd6df02f31d0"
     },
     "2026-01": {
-      "offset": 2244959,
+      "offset": 2595028,
       "length": 155369,
       "count": 193,
       "hash": "6c9644adc9dc010b"
     },
     "2025-12": {
-      "offset": 2400329,
+      "offset": 2750398,
       "length": 175962,
       "count": 217,
       "hash": "7cf75179afc663fa"
     },
     "2025-11": {
-      "offset": 2576292,
+      "offset": 2926361,
       "length": 233205,
       "count": 291,
       "hash": "325ef37bb9cb2d77"
     },
     "2025-10": {
-      "offset": 2809498,
+      "offset": 3159567,
       "length": 314742,
       "count": 384,
       "hash": "fadafe2553c541ff"
     },
     "2025-09": {
-      "offset": 3124241,
-      "length": 365007,
+      "offset": 3474310,
+      "length": 365049,
       "count": 448,
-      "hash": "af0bf7fa938e85db"
+      "hash": "805f6ff5feee0e49"
     },
     "2025-08": {
-      "offset": 3489249,
+      "offset": 3839360,
       "length": 314288,
       "count": 387,
       "hash": "4228f3f7a7964f5a"
     },
     "2025-07": {
-      "offset": 3803538,
+      "offset": 4153649,
       "length": 166861,
       "count": 208,
       "hash": "5d668fd952ea77df"
     },
     "2025-06": {
-      "offset": 3970400,
+      "offset": 4320511,
       "length": 463,
       "count": 1,
       "hash": "90171812929390fa"
     },
     "2025-05": {
-      "offset": 3970864,
+      "offset": 4320975,
       "length": 974,
       "count": 2,
       "hash": "b21829f7522050ae"
     },
     "2025-04": {
-      "offset": 3971839,
+      "offset": 4321950,
       "length": 501,
       "count": 1,
       "hash": "9a24589392f92a17"
     },
     "2025-02": {
-      "offset": 3972341,
+      "offset": 4322452,
       "length": 533,
       "count": 1,
       "hash": "b774f8c1b1cede01"
     },
     "2024-10": {
-      "offset": 3972875,
+      "offset": 4322986,
       "length": 498,
       "count": 1,
       "hash": "41ababb3b9a3295d"

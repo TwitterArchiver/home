@@ -2,236 +2,248 @@
   "repo": "Sakura2333owo",
   "account": "Sakura2333owo",
   "source": "https://twitterarchiver.github.io/Sakura2333owo/accounts/Sakura2333owo/wayback_snapshots/index.json",
-  "etag": "\"6ac0bfb3-3df2f0\"",
-  "bytes": 4059888,
-  "generated": "2026-10-04T11:59:01Z",
+  "etag": "\"6b101220-3ec865\"",
+  "bytes": 4114533,
+  "generated": "2026-12-06T15:25:09Z",
   "range": true,
-  "total": 4641,
+  "total": 4698,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
-      "length": 21853,
-      "count": 24,
-      "hash": "5ab80bc8a9526f10"
+      "length": 6912,
+      "count": 7,
+      "hash": "956f609c6764bf85"
+    },
+    "2026-10": {
+      "offset": 6914,
+      "length": 44274,
+      "count": 46,
+      "hash": "4c6087864c734da4"
+    },
+    "2026-09": {
+      "offset": 51189,
+      "length": 22331,
+      "count": 25,
+      "hash": "45f3f3697092032c"
     },
     "2026-08": {
-      "offset": 21855,
+      "offset": 73521,
       "length": 59111,
       "count": 66,
       "hash": "54197f0fdbfe21ac"
     },
     "2026-07": {
-      "offset": 80967,
+      "offset": 132633,
       "length": 8317,
       "count": 9,
       "hash": "e57ab0eea53aae6b"
     },
     "2026-06": {
-      "offset": 89285,
+      "offset": 140951,
       "length": 18514,
       "count": 20,
       "hash": "0595a52bfa3ad1cd"
     },
     "2026-05": {
-      "offset": 107800,
+      "offset": 159466,
       "length": 20068,
       "count": 23,
       "hash": "fcf615e7b71b3e7a"
     },
     "2026-04": {
-      "offset": 127869,
+      "offset": 179535,
       "length": 47586,
       "count": 52,
       "hash": "366e3ec22bc1b421"
     },
     "2026-03": {
-      "offset": 175456,
+      "offset": 227122,
       "length": 16992,
       "count": 16,
       "hash": "e038b2b25c213837"
     },
     "2026-02": {
-      "offset": 192449,
+      "offset": 244115,
       "length": 90731,
       "count": 97,
       "hash": "47e9bb3aa406b740"
     },
     "2026-01": {
-      "offset": 283181,
-      "length": 140092,
+      "offset": 334847,
+      "length": 140135,
       "count": 143,
-      "hash": "17ebc46f03741291"
+      "hash": "352df96e1fa36baa"
     },
     "2025-12": {
-      "offset": 423274,
-      "length": 193123,
+      "offset": 474983,
+      "length": 193166,
       "count": 201,
-      "hash": "7b9e755f43b8409f"
+      "hash": "a1de8f35f20366be"
     },
     "2025-11": {
-      "offset": 616398,
+      "offset": 668150,
       "length": 129388,
       "count": 137,
       "hash": "f3aeae1591437cef"
     },
     "2025-10": {
-      "offset": 745787,
+      "offset": 797539,
       "length": 136381,
       "count": 157,
       "hash": "c297b15eac44a95c"
     },
     "2025-09": {
-      "offset": 882169,
+      "offset": 933921,
       "length": 81027,
       "count": 88,
       "hash": "b00f854d502c5c7c"
     },
     "2025-08": {
-      "offset": 963197,
+      "offset": 1014949,
       "length": 176598,
       "count": 199,
       "hash": "a3ab8bc6ddc9237b"
     },
     "2025-07": {
-      "offset": 1139796,
-      "length": 110435,
+      "offset": 1191548,
+      "length": 110519,
       "count": 129,
-      "hash": "64b064bd1e7f3f85"
+      "hash": "86ea20c2354985fe"
     },
     "2025-06": {
-      "offset": 1250232,
-      "length": 47436,
+      "offset": 1302068,
+      "length": 47478,
       "count": 53,
-      "hash": "8137196fdfb09864"
+      "hash": "56892d6f0021e3f9"
     },
     "2025-05": {
-      "offset": 1297669,
-      "length": 85509,
+      "offset": 1349547,
+      "length": 85551,
       "count": 94,
-      "hash": "d52a7ed0695a86a5"
+      "hash": "c4f31675c850ebc0"
     },
     "2025-04": {
-      "offset": 1383179,
+      "offset": 1435099,
       "length": 162923,
       "count": 187,
       "hash": "3a558645f2104290"
     },
     "2025-03": {
-      "offset": 1546103,
+      "offset": 1598023,
       "length": 117538,
       "count": 137,
       "hash": "521d0f66cf3a638a"
     },
     "2025-02": {
-      "offset": 1663642,
-      "length": 338930,
+      "offset": 1715562,
+      "length": 338972,
       "count": 391,
-      "hash": "9847283b804b244e"
+      "hash": "fca563dec1ee9f54"
     },
     "2025-01": {
-      "offset": 2002573,
-      "length": 304095,
-      "count": 347,
-      "hash": "47314b506aee40c8"
+      "offset": 2054535,
+      "length": 306568,
+      "count": 350,
+      "hash": "f6673146987020ea"
     },
     "2024-12": {
-      "offset": 2306669,
+      "offset": 2361104,
       "length": 344646,
       "count": 408,
       "hash": "1188816419b598fe"
     },
     "2024-11": {
-      "offset": 2651316,
+      "offset": 2705751,
       "length": 202779,
       "count": 241,
       "hash": "edd39d557eb8c75f"
     },
     "2024-10": {
-      "offset": 2854096,
+      "offset": 2908531,
       "length": 48358,
       "count": 55,
       "hash": "fc1420c202388711"
     },
     "2024-09": {
-      "offset": 2902455,
-      "length": 265020,
+      "offset": 2956890,
+      "length": 265062,
       "count": 312,
-      "hash": "cd82e8aa52d0d905"
+      "hash": "f0d5aa93f16aed0e"
     },
     "2024-08": {
-      "offset": 3167476,
+      "offset": 3221953,
       "length": 343074,
       "count": 407,
       "hash": "1877a91c18b992fb"
     },
     "2024-07": {
-      "offset": 3510551,
-      "length": 356745,
+      "offset": 3565028,
+      "length": 356829,
       "count": 428,
-      "hash": "2437bb1d5eb1e08b"
+      "hash": "af79d6a6b28ac340"
     },
     "2024-06": {
-      "offset": 3867297,
-      "length": 117528,
+      "offset": 3921858,
+      "length": 117612,
       "count": 139,
-      "hash": "a5eb2a1a83fdbed0"
+      "hash": "217478329628b822"
     },
     "2024-05": {
-      "offset": 3984826,
+      "offset": 4039471,
       "length": 64181,
       "count": 67,
       "hash": "eac2d82949a90e13"
     },
     "2024-02": {
-      "offset": 4049008,
+      "offset": 4103653,
       "length": 569,
       "count": 1,
       "hash": "2d4882d6062fcb11"
     },
     "2024-01": {
-      "offset": 4049578,
+      "offset": 4104223,
       "length": 466,
       "count": 1,
       "hash": "926d170e2bf5c56a"
     },
     "2023-12": {
-      "offset": 4050045,
+      "offset": 4104690,
       "length": 1135,
       "count": 1,
       "hash": "c23b0facebaf36d5"
     },
     "2023-11": {
-      "offset": 4051181,
+      "offset": 4105826,
       "length": 739,
       "count": 1,
       "hash": "3ef29c1058eeed4e"
     },
     "2023-09": {
-      "offset": 4051921,
+      "offset": 4106566,
       "length": 925,
       "count": 1,
       "hash": "eef2f11da8aa61e3"
     },
     "2023-05": {
-      "offset": 4052847,
+      "offset": 4107492,
       "length": 897,
       "count": 1,
       "hash": "0d82d758b9ae9140"
     },
     "2023-04": {
-      "offset": 4053745,
+      "offset": 4108390,
       "length": 2917,
       "count": 4,
       "hash": "d89d7d44d3706280"
     },
     "2023-03": {
-      "offset": 4056663,
+      "offset": 4111308,
       "length": 833,
       "count": 1,
       "hash": "702531312241ef3f"
     },
     "2023-02": {
-      "offset": 4057497,
+      "offset": 4112142,
       "length": 2390,
       "count": 3,
       "hash": "53c363547baab93a"

@@ -2,56 +2,68 @@
   "repo": "axzameyzed",
   "account": "axzameyzed",
   "source": "https://twitterarchiver.github.io/axzameyzed/accounts/axzameyzed/wayback_snapshots/index.json",
-  "etag": "\"6ac54e33-36424f\"",
-  "bytes": 3555919,
-  "generated": "2026-10-11T12:28:11Z",
+  "etag": "\"6b1537d5-3be11b\"",
+  "bytes": 3924251,
+  "generated": "2026-12-06T15:25:51Z",
   "range": true,
-  "total": 4320,
+  "total": 4775,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 11310,
-      "count": 15,
-      "hash": "8267aef047b438c6"
+      "length": 10091,
+      "count": 12,
+      "hash": "3028d4a8b4197077"
+    },
+    "2026-11": {
+      "offset": 10093,
+      "length": 125658,
+      "count": 156,
+      "hash": "db991536389a63d4"
+    },
+    "2026-10": {
+      "offset": 135752,
+      "length": 242953,
+      "count": 301,
+      "hash": "7d762f3b0e249cb2"
     },
     "2026-09": {
-      "offset": 11312,
+      "offset": 378706,
       "length": 191634,
       "count": 232,
       "hash": "a9911c2b7e4f96d8"
     },
     "2026-08": {
-      "offset": 202947,
+      "offset": 570341,
       "length": 411315,
       "count": 494,
       "hash": "9596a3bcd4372b22"
     },
     "2026-07": {
-      "offset": 614263,
-      "length": 547879,
-      "count": 676,
-      "hash": "8098330f46d532be"
+      "offset": 981657,
+      "length": 548817,
+      "count": 677,
+      "hash": "4c810883e105df25"
     },
     "2026-06": {
-      "offset": 1162143,
+      "offset": 1530475,
       "length": 1053912,
       "count": 1271,
       "hash": "4b1b536e5c6dee3d"
     },
     "2026-05": {
-      "offset": 2216056,
+      "offset": 2584388,
       "length": 1337446,
       "count": 1628,
       "hash": "2be9a1e049b1691b"
     },
     "2026-04": {
-      "offset": 3553503,
+      "offset": 3921835,
       "length": 1859,
       "count": 3,
       "hash": "7b3bc4984e8b8fea"
     },
     "2026-01": {
-      "offset": 3555363,
+      "offset": 3923695,
       "length": 555,
       "count": 1,
       "hash": "caf8224a9f92d2a1"

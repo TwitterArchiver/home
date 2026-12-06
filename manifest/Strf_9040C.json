@@ -2,11 +2,11 @@
   "repo": "Strf_9040C",
   "account": "Strf_9040C",
   "source": "https://twitterarchiver.github.io/Strf_9040C/accounts/Strf_9040C/wayback_snapshots/index.json",
-  "etag": "\"6ac14a10-1f5968\"",
-  "bytes": 2054504,
-  "generated": "2026-10-04T11:59:12Z",
+  "etag": "\"6b10bb81-1f6380\"",
+  "bytes": 2057088,
+  "generated": "2026-12-06T15:25:18Z",
   "range": true,
-  "total": 2092,
+  "total": 2095,
   "months": {
     "2026-10": {
       "offset": 1,
@@ -76,12 +76,12 @@
     },
     "2025-01": {
       "offset": 1387269,
-      "length": 460756,
-      "count": 515,
-      "hash": "0db7494505380edf"
+      "length": 463340,
+      "count": 518,
+      "hash": "0c3605187603659d"
     },
     "2024-12": {
-      "offset": 1848026,
+      "offset": 1850610,
       "length": 206477,
       "count": 215,
       "hash": "12a347d768d500b1"

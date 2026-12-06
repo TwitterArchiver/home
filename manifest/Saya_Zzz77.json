@@ -2,56 +2,68 @@
   "repo": "Saya_Zzz77",
   "account": "Saya_Zzz77",
   "source": "https://twitterarchiver.github.io/Saya_Zzz77/accounts/Saya_Zzz77/wayback_snapshots/index.json",
-  "etag": "\"6ac0b901-8a8cf\"",
-  "bytes": 567503,
-  "generated": "2026-10-04T11:59:00Z",
+  "etag": "\"6b100ce1-94d31\"",
+  "bytes": 609585,
+  "generated": "2026-12-06T15:25:10Z",
   "range": true,
-  "total": 614,
+  "total": 665,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
+      "length": 29212,
+      "count": 36,
+      "hash": "7ad84964afcbebca"
+    },
+    "2026-10": {
+      "offset": 29214,
+      "length": 12868,
+      "count": 15,
+      "hash": "a2caf330e76cf743"
+    },
+    "2026-09": {
+      "offset": 42083,
       "length": 15003,
       "count": 15,
       "hash": "f9e0897d443629a7"
     },
     "2026-08": {
-      "offset": 15005,
+      "offset": 57087,
       "length": 262659,
       "count": 261,
       "hash": "1625fd11761e2f14"
     },
     "2026-07": {
-      "offset": 277665,
+      "offset": 319747,
       "length": 102355,
       "count": 113,
       "hash": "3c5ffbc8f5ff5392"
     },
     "2026-06": {
-      "offset": 380021,
+      "offset": 422103,
       "length": 132173,
       "count": 161,
       "hash": "e2058059da004ac4"
     },
     "2026-05": {
-      "offset": 512195,
+      "offset": 554277,
       "length": 37612,
       "count": 42,
       "hash": "c8ff7dfea40096b8"
     },
     "2026-04": {
-      "offset": 549808,
+      "offset": 591890,
       "length": 4186,
       "count": 5,
       "hash": "6c081d661cf0ec15"
     },
     "2026-03": {
-      "offset": 553995,
+      "offset": 596077,
       "length": 12565,
       "count": 16,
       "hash": "9c00761976106cd3"
     },
     "2026-02": {
-      "offset": 566561,
+      "offset": 608643,
       "length": 941,
       "count": 1,
       "hash": "9ad9fa4a88489065"

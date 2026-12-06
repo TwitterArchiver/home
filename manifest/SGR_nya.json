@@ -2,80 +2,92 @@
   "repo": "SGR_nya",
   "account": "SGR_nya",
   "source": "https://twitterarchiver.github.io/SGR_nya/accounts/SGR_nya/wayback_snapshots/index.json",
-  "etag": "\"6ac0b6ae-baa8f\"",
-  "bytes": 764559,
-  "generated": "2026-10-04T11:58:57Z",
+  "etag": "\"6b0f1d0c-dd8d3\"",
+  "bytes": 907475,
+  "generated": "2026-12-06T15:25:07Z",
   "range": true,
-  "total": 884,
+  "total": 1043,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
+      "length": 81937,
+      "count": 86,
+      "hash": "52028a049b200bc4"
+    },
+    "2026-10": {
+      "offset": 81939,
+      "length": 60934,
+      "count": 73,
+      "hash": "2b5307589191b109"
+    },
+    "2026-09": {
+      "offset": 142874,
       "length": 42817,
       "count": 47,
       "hash": "5599af7940446b3a"
     },
     "2026-08": {
-      "offset": 42819,
+      "offset": 185692,
       "length": 56146,
       "count": 64,
       "hash": "0634cf4db27b788b"
     },
     "2026-07": {
-      "offset": 98966,
+      "offset": 241839,
       "length": 111825,
       "count": 131,
       "hash": "1bf3516d629ca8f4"
     },
     "2026-06": {
-      "offset": 210792,
+      "offset": 353665,
       "length": 108633,
       "count": 132,
       "hash": "9649da80015edf4a"
     },
     "2026-05": {
-      "offset": 319426,
+      "offset": 462299,
       "length": 77140,
       "count": 80,
       "hash": "1edd4e467767e0ea"
     },
     "2026-04": {
-      "offset": 396567,
-      "length": 55981,
+      "offset": 539440,
+      "length": 56024,
       "count": 64,
-      "hash": "8f2cd73290aa9f2a"
+      "hash": "bd6d33ea23357fde"
     },
     "2026-03": {
-      "offset": 452549,
+      "offset": 595465,
       "length": 58335,
       "count": 68,
       "hash": "24b77a4e4a3fad49"
     },
     "2026-02": {
-      "offset": 510885,
+      "offset": 653801,
       "length": 95309,
       "count": 111,
       "hash": "7ae21c8db564d67a"
     },
     "2026-01": {
-      "offset": 606195,
+      "offset": 749111,
       "length": 106219,
       "count": 126,
       "hash": "467b4c2ce1ae6c37"
     },
     "2025-12": {
-      "offset": 712415,
+      "offset": 855331,
       "length": 50174,
       "count": 58,
       "hash": "11c5f77484a51754"
     },
     "2024-12": {
-      "offset": 762590,
+      "offset": 905506,
       "length": 684,
       "count": 1,
       "hash": "ec981ab78db53d42"
     },
     "2023-01": {
-      "offset": 763275,
+      "offset": 906191,
       "length": 1283,
       "count": 2,
       "hash": "2e643a71b6ffb8d9"

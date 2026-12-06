@@ -2,9 +2,9 @@
   "repo": "SHIIII_1201",
   "account": "SHIIII_1201",
   "source": "https://twitterarchiver.github.io/SHIIII_1201/accounts/SHIIII_1201/wayback_snapshots/index.json",
-  "etag": "\"6ac0b94a-166e3a\"",
-  "bytes": 1470010,
-  "generated": "2026-10-04T11:58:58Z",
+  "etag": "\"6b0f1ff1-166e7b\"",
+  "bytes": 1470075,
+  "generated": "2026-12-06T15:25:07Z",
   "range": true,
   "total": 1777,
   "months": {
@@ -46,54 +46,54 @@
     },
     "2026-04": {
       "offset": 945910,
-      "length": 456598,
+      "length": 456663,
       "count": 549,
-      "hash": "0960c1700dc19c30"
+      "hash": "665afc8cba8f1eb6"
     },
     "2026-03": {
-      "offset": 1402509,
+      "offset": 1402574,
       "length": 47275,
       "count": 61,
       "hash": "ac2161ae52825e92"
     },
     "2026-02": {
-      "offset": 1449785,
+      "offset": 1449850,
       "length": 14232,
       "count": 19,
       "hash": "192b91aa161a2255"
     },
     "2025-11": {
-      "offset": 1464018,
+      "offset": 1464083,
       "length": 681,
       "count": 1,
       "hash": "b1633bd8e64387b9"
     },
     "2025-05": {
-      "offset": 1464700,
+      "offset": 1464765,
       "length": 2928,
       "count": 4,
       "hash": "f5aee75e213dd347"
     },
     "2025-03": {
-      "offset": 1467629,
+      "offset": 1467694,
       "length": 542,
       "count": 1,
       "hash": "0a130a7a42edd2c6"
     },
     "2023-06": {
-      "offset": 1468172,
+      "offset": 1468237,
       "length": 545,
       "count": 1,
       "hash": "7cbcd67b5ba09953"
     },
     "2023-01": {
-      "offset": 1468718,
+      "offset": 1468783,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"
     },
     "2022-06": {
-      "offset": 1469197,
+      "offset": 1469262,
       "length": 812,
       "count": 1,
       "hash": "1cb5034045bb7668"

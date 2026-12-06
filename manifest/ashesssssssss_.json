@@ -2,50 +2,62 @@
   "repo": "ashesssssssss_",
   "account": "ashesssssssss_",
   "source": "https://twitterarchiver.github.io/ashesssssssss_/accounts/ashesssssssss_/wayback_snapshots/index.json",
-  "etag": "\"6ac54c9f-c13d7\"",
-  "bytes": 791511,
-  "generated": "2026-10-11T12:28:10Z",
+  "etag": "\"6b148bd9-1dc3b5\"",
+  "bytes": 1950645,
+  "generated": "2026-12-06T15:25:49Z",
   "range": true,
-  "total": 1030,
+  "total": 2574,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 66696,
-      "count": 83,
-      "hash": "40eeccde2c63b13b"
+      "length": 20233,
+      "count": 29,
+      "hash": "a1d3337861ed46b6"
+    },
+    "2026-11": {
+      "offset": 20235,
+      "length": 567857,
+      "count": 753,
+      "hash": "164061ea5cd51a66"
+    },
+    "2026-10": {
+      "offset": 588093,
+      "length": 637738,
+      "count": 845,
+      "hash": "972e34ef2f6cadcf"
     },
     "2026-09": {
-      "offset": 66698,
+      "offset": 1225832,
       "length": 537512,
       "count": 703,
       "hash": "ad5547d4d4b51b01"
     },
     "2026-08": {
-      "offset": 604211,
+      "offset": 1763345,
       "length": 172928,
       "count": 224,
       "hash": "42ed4929a1c1e99e"
     },
     "2026-04": {
-      "offset": 777140,
+      "offset": 1936274,
       "length": 11224,
       "count": 15,
       "hash": "8a0ef193331a771b"
     },
     "2026-03": {
-      "offset": 788365,
+      "offset": 1947499,
       "length": 1076,
       "count": 2,
       "hash": "31ed93d9364eb617"
     },
     "2025-04": {
-      "offset": 789442,
+      "offset": 1948576,
       "length": 1413,
       "count": 2,
       "hash": "ce1a3671bccb8f37"
     },
     "2025-01": {
-      "offset": 790856,
+      "offset": 1949990,
       "length": 654,
       "count": 1,
       "hash": "6ff9abeb0a38e531"

@@ -2,9 +2,9 @@
   "repo": "AngffaBang",
   "account": "AngffaBang",
   "source": "https://twitterarchiver.github.io/AngffaBang/accounts/AngffaBang/wayback_snapshots/index.json",
-  "etag": "\"6ad478c3-3d12e3\"",
-  "bytes": 4002531,
-  "generated": "2026-10-18T10:35:24Z",
+  "etag": "\"6b0da1f5-3d130d\"",
+  "bytes": 4002573,
+  "generated": "2026-12-06T15:23:55Z",
   "range": true,
   "total": 5223,
   "months": {
@@ -148,24 +148,24 @@
     },
     "2024-08": {
       "offset": 3644787,
-      "length": 64141,
+      "length": 64183,
       "count": 85,
-      "hash": "c57f920eff06bec0"
+      "hash": "a5458d808cc382ae"
     },
     "2024-07": {
-      "offset": 3708929,
+      "offset": 3708971,
       "length": 1324,
       "count": 2,
       "hash": "318e258f82162c66"
     },
     "2024-06": {
-      "offset": 3710254,
+      "offset": 3710296,
       "length": 91560,
       "count": 122,
       "hash": "d3b7175c41f079d1"
     },
     "2024-05": {
-      "offset": 3801815,
+      "offset": 3801857,
       "length": 200715,
       "count": 269,
       "hash": "3656d804fd8744b6"
