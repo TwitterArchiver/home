@@ -2,56 +2,68 @@
   "repo": "luna_1111__",
   "account": "luna_1111__",
   "source": "https://twitterarchiver.github.io/luna_1111__/accounts/luna_1111__/wayback_snapshots/index.json",
-  "etag": "\"6aca8408-2925af\"",
-  "bytes": 2696623,
-  "generated": "2026-10-11T12:28:44Z",
+  "etag": "\"6b1ada76-30c0ea\"",
+  "bytes": 3195114,
+  "generated": "2026-12-13T21:06:46Z",
   "range": true,
-  "total": 3520,
+  "total": 4198,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 181387,
-      "count": 240,
-      "hash": "88f175cd1cdb62db"
+      "length": 48886,
+      "count": 68,
+      "hash": "aee67bd5f7ee678c"
+    },
+    "2026-11": {
+      "offset": 48888,
+      "length": 204655,
+      "count": 277,
+      "hash": "77dea689fcc80a3a"
+    },
+    "2026-10": {
+      "offset": 253544,
+      "length": 426270,
+      "count": 573,
+      "hash": "7e370d6b69030f92"
     },
     "2026-09": {
-      "offset": 181389,
+      "offset": 679815,
       "length": 292547,
       "count": 390,
       "hash": "301fd1571f45592a"
     },
     "2026-08": {
-      "offset": 473937,
+      "offset": 972363,
       "length": 171713,
       "count": 224,
       "hash": "9732b97b3ba61ad9"
     },
     "2026-07": {
-      "offset": 645651,
+      "offset": 1144077,
       "length": 428195,
       "count": 556,
       "hash": "51fce569f505bd08"
     },
     "2026-06": {
-      "offset": 1073847,
+      "offset": 1572273,
       "length": 401343,
       "count": 510,
       "hash": "5fb4ab6070e8fd66"
     },
     "2026-05": {
-      "offset": 1475191,
+      "offset": 1973617,
       "length": 497868,
       "count": 644,
       "hash": "54b8f3a058e3b99a"
     },
     "2026-04": {
-      "offset": 1973060,
-      "length": 645976,
+      "offset": 2471486,
+      "length": 646041,
       "count": 848,
-      "hash": "ee64263b4284ba7e"
+      "hash": "dc84ec0219cb87bc"
     },
     "2026-03": {
-      "offset": 2619037,
+      "offset": 3117528,
       "length": 77585,
       "count": 108,
       "hash": "4d6bcaaf52728634"

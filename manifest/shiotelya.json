@@ -2,80 +2,92 @@
   "repo": "shiotelya",
   "account": "shiotelya",
   "source": "https://twitterarchiver.github.io/shiotelya/accounts/shiotelya/wayback_snapshots/index.json",
-  "etag": "\"6acdfa7b-c988f\"",
-  "bytes": 825487,
-  "generated": "2026-10-18T10:39:37Z",
+  "etag": "\"6b1d81be-d15db\"",
+  "bytes": 857563,
+  "generated": "2026-12-13T21:07:17Z",
   "range": true,
-  "total": 800,
+  "total": 837,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 30785,
-      "count": 27,
-      "hash": "e346004fe7ef013c"
+      "length": 9811,
+      "count": 12,
+      "hash": "eda03c285d36d794"
+    },
+    "2026-11": {
+      "offset": 9813,
+      "length": 10705,
+      "count": 12,
+      "hash": "cd752c66946061c9"
+    },
+    "2026-10": {
+      "offset": 20519,
+      "length": 41871,
+      "count": 39,
+      "hash": "9b97116c09efe8bd"
     },
     "2026-09": {
-      "offset": 30787,
-      "length": 332520,
-      "count": 330,
-      "hash": "258202aaa39d2f26"
+      "offset": 62391,
+      "length": 332992,
+      "count": 331,
+      "hash": "dec6f5d7bdc581e8"
     },
     "2026-08": {
-      "offset": 363308,
+      "offset": 395384,
       "length": 424451,
       "count": 400,
       "hash": "a88cce4b2aef9b9b"
     },
     "2026-07": {
-      "offset": 787760,
+      "offset": 819836,
       "length": 18450,
       "count": 22,
       "hash": "7b5a460513e19b19"
     },
     "2026-06": {
-      "offset": 806211,
+      "offset": 838287,
       "length": 4832,
       "count": 6,
       "hash": "a719844634b8a6be"
     },
     "2026-05": {
-      "offset": 811044,
+      "offset": 843120,
       "length": 5961,
       "count": 6,
       "hash": "a5e122ee9fab1e26"
     },
     "2026-04": {
-      "offset": 817006,
+      "offset": 849082,
       "length": 2810,
       "count": 3,
       "hash": "bc2e706aa92049c6"
     },
     "2026-02": {
-      "offset": 819817,
+      "offset": 851893,
       "length": 1864,
       "count": 2,
       "hash": "be62b5a77687d8be"
     },
     "2025-12": {
-      "offset": 821682,
+      "offset": 853758,
       "length": 902,
       "count": 1,
       "hash": "fbf81ffea2b32e53"
     },
     "2025-01": {
-      "offset": 822585,
+      "offset": 854661,
       "length": 1305,
       "count": 1,
       "hash": "f6202ffd8aeb401c"
     },
     "2024-12": {
-      "offset": 823891,
+      "offset": 855967,
       "length": 1086,
       "count": 1,
       "hash": "735c274c7c8a2606"
     },
     "2022-08": {
-      "offset": 824978,
+      "offset": 857054,
       "length": 508,
       "count": 1,
       "hash": "f686d7c9fa0273bb"

@@ -2,50 +2,62 @@
   "repo": "for_4ngel",
   "account": "for_4ngel",
   "source": "https://twitterarchiver.github.io/for_4ngel/accounts/for_4ngel/wayback_snapshots/index.json",
-  "etag": "\"6ac75ba3-14020c\"",
-  "bytes": 1311244,
-  "generated": "2026-10-11T12:28:28Z",
+  "etag": "\"6b177a1f-14fa0c\"",
+  "bytes": 1374732,
+  "generated": "2026-12-13T21:06:12Z",
   "range": true,
-  "total": 1340,
+  "total": 1410,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
+      "length": 41896,
+      "count": 51,
+      "hash": "b8204861075e3ce7"
+    },
+    "2026-10": {
+      "offset": 41898,
+      "length": 21196,
+      "count": 19,
+      "hash": "f1bd4d502673494f"
+    },
+    "2026-09": {
+      "offset": 63095,
       "length": 14974,
       "count": 14,
       "hash": "779c9b7cd9312e8b"
     },
     "2026-08": {
-      "offset": 14976,
-      "length": 61347,
+      "offset": 78070,
+      "length": 61741,
       "count": 59,
-      "hash": "fb34ff941e7f471c"
+      "hash": "4dbcfb224d7a5a02"
     },
     "2026-07": {
-      "offset": 76324,
+      "offset": 139812,
       "length": 85163,
       "count": 93,
       "hash": "b2404b827559fa5a"
     },
     "2026-06": {
-      "offset": 161488,
+      "offset": 224976,
       "length": 612249,
       "count": 637,
       "hash": "cef30f44a2545f50"
     },
     "2026-05": {
-      "offset": 773738,
+      "offset": 837226,
       "length": 536437,
       "count": 535,
       "hash": "2c3682957766364f"
     },
     "2026-04": {
-      "offset": 1310176,
+      "offset": 1373664,
       "length": 613,
       "count": 1,
       "hash": "1cc41fc6c5ad4496"
     },
     "2025-01": {
-      "offset": 1310790,
+      "offset": 1374278,
       "length": 453,
       "count": 1,
       "hash": "d3b42eff4ef7a9f9"

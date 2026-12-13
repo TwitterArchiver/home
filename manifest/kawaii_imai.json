@@ -2,11 +2,11 @@
   "repo": "kawaii_imai",
   "account": "kawaii_imai",
   "source": "https://twitterarchiver.github.io/kawaii_imai/accounts/kawaii_imai/wayback_snapshots/index.json",
-  "etag": "\"6ac940be-ce67f\"",
-  "bytes": 845439,
-  "generated": "2026-10-11T12:28:36Z",
+  "etag": "\"6b18a628-cea12\"",
+  "bytes": 846354,
+  "generated": "2026-12-13T21:06:33Z",
   "range": true,
-  "total": 925,
+  "total": 926,
   "months": {
     "2026-10": {
       "offset": 1,
@@ -16,36 +16,36 @@
     },
     "2026-09": {
       "offset": 66455,
-      "length": 125145,
-      "count": 140,
-      "hash": "f86ea51045bf7084"
+      "length": 126060,
+      "count": 141,
+      "hash": "d92db12da224a5e4"
     },
     "2026-08": {
-      "offset": 191601,
+      "offset": 192516,
       "length": 88572,
       "count": 87,
       "hash": "04a5c14a6679ad68"
     },
     "2026-07": {
-      "offset": 280174,
+      "offset": 281089,
       "length": 71019,
       "count": 75,
       "hash": "0ecf7e176808ac02"
     },
     "2026-06": {
-      "offset": 351194,
+      "offset": 352109,
       "length": 156030,
       "count": 168,
       "hash": "6fe063524f0676a3"
     },
     "2026-05": {
-      "offset": 507225,
+      "offset": 508140,
       "length": 273135,
       "count": 309,
       "hash": "f74da928bcf07d2c"
     },
     "2026-04": {
-      "offset": 780361,
+      "offset": 781276,
       "length": 65077,
       "count": 77,
       "hash": "85b5b62b8b2c707e"

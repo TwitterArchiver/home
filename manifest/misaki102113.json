@@ -2,80 +2,80 @@
   "repo": "misaki102113",
   "account": "misaki102113",
   "source": "https://twitterarchiver.github.io/misaki102113/accounts/misaki102113/wayback_snapshots/index.json",
-  "etag": "\"6acb4ebe-19c7e3\"",
-  "bytes": 1689571,
-  "generated": "2026-10-11T12:28:46Z",
+  "etag": "\"6b1adec3-19da14\"",
+  "bytes": 1694228,
+  "generated": "2026-12-13T21:06:51Z",
   "range": true,
-  "total": 2072,
+  "total": 2078,
   "months": {
     "2026-09": {
       "offset": 1,
-      "length": 527649,
-      "count": 631,
-      "hash": "a67a1306d3d32714"
+      "length": 532241,
+      "count": 637,
+      "hash": "1264de9fddb5720b"
     },
     "2026-08": {
-      "offset": 527651,
+      "offset": 532243,
       "length": 103820,
       "count": 128,
       "hash": "18c4a28c2a4f0f00"
     },
     "2026-07": {
-      "offset": 631472,
+      "offset": 636064,
       "length": 115520,
       "count": 143,
       "hash": "333739925f1e040f"
     },
     "2026-06": {
-      "offset": 746993,
+      "offset": 751585,
       "length": 123220,
       "count": 151,
       "hash": "db1bd1bfde8a6175"
     },
     "2026-05": {
-      "offset": 870214,
+      "offset": 874806,
       "length": 354213,
       "count": 445,
       "hash": "fdd713597603e27d"
     },
     "2026-04": {
-      "offset": 1224428,
-      "length": 200672,
+      "offset": 1229020,
+      "length": 200737,
       "count": 252,
-      "hash": "3deead367d1d3e29"
+      "hash": "9a37cddc0f6107be"
     },
     "2026-03": {
-      "offset": 1425101,
+      "offset": 1429758,
       "length": 238301,
       "count": 293,
       "hash": "3f20c2fc54da8f48"
     },
     "2026-02": {
-      "offset": 1663403,
+      "offset": 1668060,
       "length": 508,
       "count": 1,
       "hash": "704deebf11d6dc87"
     },
     "2025-11": {
-      "offset": 1663912,
+      "offset": 1668569,
       "length": 9068,
       "count": 11,
       "hash": "fa3b758b768818c9"
     },
     "2025-10": {
-      "offset": 1672981,
+      "offset": 1677638,
       "length": 15491,
       "count": 15,
       "hash": "833969d17f06bff6"
     },
     "2024-04": {
-      "offset": 1688473,
+      "offset": 1693130,
       "length": 564,
       "count": 1,
       "hash": "088b485b6b525ca0"
     },
     "2021-08": {
-      "offset": 1689038,
+      "offset": 1693695,
       "length": 532,
       "count": 1,
       "hash": "d4de9b41ec83bde5"

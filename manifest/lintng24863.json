@@ -2,56 +2,68 @@
   "repo": "lintng24863",
   "account": "lintng24863",
   "source": "https://twitterarchiver.github.io/lintng24863/accounts/lintng24863/wayback_snapshots/index.json",
-  "etag": "\"6ac9f9d1-670e6\"",
-  "bytes": 422118,
-  "generated": "2026-10-11T12:28:41Z",
+  "etag": "\"6b1a32f9-79a14\"",
+  "bytes": 498196,
+  "generated": "2026-12-13T21:06:51Z",
   "range": true,
-  "total": 518,
+  "total": 606,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 2811,
-      "count": 3,
-      "hash": "8f63e2871e07c050"
+      "length": 10428,
+      "count": 13,
+      "hash": "871b6321c9c31af4"
+    },
+    "2026-11": {
+      "offset": 10430,
+      "length": 9942,
+      "count": 12,
+      "hash": "67fdedba7fa0844c"
+    },
+    "2026-10": {
+      "offset": 20373,
+      "length": 57819,
+      "count": 65,
+      "hash": "e45cc76a49f508f0"
     },
     "2026-09": {
-      "offset": 2813,
-      "length": 8698,
-      "count": 10,
-      "hash": "69587ccbf9d96217"
+      "offset": 78193,
+      "length": 9396,
+      "count": 11,
+      "hash": "89c9f874014b305a"
     },
     "2026-08": {
-      "offset": 11512,
+      "offset": 87590,
       "length": 1553,
       "count": 2,
       "hash": "f82ad29f317e338a"
     },
     "2026-07": {
-      "offset": 13066,
+      "offset": 89144,
       "length": 46111,
       "count": 56,
       "hash": "8ce372c2d2425b32"
     },
     "2026-06": {
-      "offset": 59178,
+      "offset": 135256,
       "length": 95226,
       "count": 116,
       "hash": "de430bfcad00fe3a"
     },
     "2026-05": {
-      "offset": 154405,
+      "offset": 230483,
       "length": 251026,
       "count": 310,
       "hash": "71f73e3bd9231f25"
     },
     "2026-04": {
-      "offset": 405432,
+      "offset": 481510,
       "length": 14334,
       "count": 18,
       "hash": "fd99da02ddcea083"
     },
     "2026-02": {
-      "offset": 419767,
+      "offset": 495845,
       "length": 2350,
       "count": 3,
       "hash": "f39c7d4897224bbf"

@@ -2,38 +2,50 @@
   "repo": "kittyTTwTT",
   "account": "kittyTTwTT",
   "source": "https://twitterarchiver.github.io/kittyTTwTT/accounts/kittyTTwTT/wayback_snapshots/index.json",
-  "etag": "\"6ac940fd-6ef1c\"",
-  "bytes": 454428,
-  "generated": "2026-10-11T12:28:37Z",
+  "etag": "\"6b196969-abca3\"",
+  "bytes": 703651,
+  "generated": "2026-12-13T21:06:33Z",
   "range": true,
-  "total": 477,
+  "total": 749,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 32490,
-      "count": 35,
-      "hash": "3ecf8d0ce6682ad1"
+      "length": 23934,
+      "count": 27,
+      "hash": "b483ac80c4ff5894"
+    },
+    "2026-11": {
+      "offset": 23936,
+      "length": 78157,
+      "count": 84,
+      "hash": "b7a3e76c1fc2d3d2"
+    },
+    "2026-10": {
+      "offset": 102094,
+      "length": 179620,
+      "count": 196,
+      "hash": "3a37d00a18fe75b4"
     },
     "2026-09": {
-      "offset": 32492,
+      "offset": 281715,
       "length": 171030,
       "count": 176,
       "hash": "864741cd7602d7bb"
     },
     "2026-08": {
-      "offset": 203523,
+      "offset": 452746,
       "length": 215947,
       "count": 229,
       "hash": "b6b84d3c4b4cd29a"
     },
     "2026-07": {
-      "offset": 419471,
+      "offset": 668694,
       "length": 34323,
       "count": 36,
       "hash": "28e22b3b59d7cae3"
     },
     "2026-06": {
-      "offset": 453795,
+      "offset": 703018,
       "length": 632,
       "count": 1,
       "hash": "b82de6ecd416da79"

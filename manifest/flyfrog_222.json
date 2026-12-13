@@ -2,9 +2,9 @@
   "repo": "flyfrog_222",
   "account": "flyfrog_222",
   "source": "https://twitterarchiver.github.io/flyfrog_222/accounts/flyfrog_222/wayback_snapshots/index.json",
-  "etag": "\"6aab994b-a232d\"",
-  "bytes": 664365,
-  "generated": "2026-09-20T10:55:47Z",
+  "etag": "\"6b177a7d-a236e\"",
+  "bytes": 664430,
+  "generated": "2026-12-13T21:06:11Z",
   "range": true,
   "total": 755,
   "months": {
@@ -22,12 +22,12 @@
     },
     "2026-06": {
       "offset": 250476,
-      "length": 227246,
+      "length": 227311,
       "count": 249,
-      "hash": "655c9d43866ab51f"
+      "hash": "1ccbe999c5252d23"
     },
     "2026-05": {
-      "offset": 477723,
+      "offset": 477788,
       "length": 186641,
       "count": 209,
       "hash": "01a69dda18a9dd55"

@@ -2,9 +2,9 @@
   "repo": "murrtttt0ro",
   "account": "murrtttt0ro",
   "source": "https://twitterarchiver.github.io/murrtttt0ro/accounts/murrtttt0ro/wayback_snapshots/index.json",
-  "etag": "\"6aaf903a-2ec72\"",
-  "bytes": 191602,
-  "generated": "2026-09-20T10:56:16Z",
+  "etag": "\"6b1ba18e-2ecf6\"",
+  "bytes": 191734,
+  "generated": "2026-12-13T21:07:00Z",
   "range": true,
   "total": 221,
   "months": {
@@ -28,24 +28,24 @@
     },
     "2026-05": {
       "offset": 35020,
-      "length": 152637,
+      "length": 152769,
       "count": 173,
-      "hash": "4c1acbd72b99369b"
+      "hash": "84b02b8d4de86b74"
     },
     "2026-04": {
-      "offset": 187658,
+      "offset": 187790,
       "length": 1985,
       "count": 2,
       "hash": "a40235f735cabb4b"
     },
     "2026-03": {
-      "offset": 189644,
+      "offset": 189776,
       "length": 904,
       "count": 1,
       "hash": "a3448cca5a477c2c"
     },
     "2026-02": {
-      "offset": 190549,
+      "offset": 190681,
       "length": 1052,
       "count": 1,
       "hash": "1f5e6608560641ae"

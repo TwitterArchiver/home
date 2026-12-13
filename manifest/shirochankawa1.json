@@ -2,9 +2,9 @@
   "repo": "shirochankawa1",
   "account": "shirochankawa1",
   "source": "https://twitterarchiver.github.io/shirochankawa1/accounts/shirochankawa1/wayback_snapshots/index.json",
-  "etag": "\"6acdfe9a-4f94a5\"",
-  "bytes": 5215397,
-  "generated": "2026-10-18T10:39:40Z",
+  "etag": "\"6b1e3380-4f9567\"",
+  "bytes": 5215591,
+  "generated": "2026-12-13T21:07:19Z",
   "range": true,
   "total": 6244,
   "months": {
@@ -34,72 +34,72 @@
     },
     "2026-04": {
       "offset": 1820996,
-      "length": 400700,
+      "length": 400743,
       "count": 474,
-      "hash": "dca9e20552a5ce59"
+      "hash": "18cde109d1fd82ca"
     },
     "2026-03": {
-      "offset": 2221697,
-      "length": 607323,
+      "offset": 2221740,
+      "length": 607388,
       "count": 722,
-      "hash": "868f045b24463099"
+      "hash": "62e587bfbb90c698"
     },
     "2026-02": {
-      "offset": 2829021,
+      "offset": 2829129,
       "length": 976610,
       "count": 1194,
       "hash": "ed72d72f3b04aac7"
     },
     "2026-01": {
-      "offset": 3805632,
-      "length": 361415,
+      "offset": 3805740,
+      "length": 361501,
       "count": 426,
-      "hash": "4b642257e4caabec"
+      "hash": "5d4941efac96c6f9"
     },
     "2025-12": {
-      "offset": 4167048,
+      "offset": 4167242,
       "length": 330357,
       "count": 396,
       "hash": "ed7776cbfe6a0309"
     },
     "2025-11": {
-      "offset": 4497406,
+      "offset": 4497600,
       "length": 710450,
       "count": 868,
       "hash": "abb2ba522cd9e316"
     },
     "2025-10": {
-      "offset": 5207857,
+      "offset": 5208051,
       "length": 1754,
       "count": 2,
       "hash": "a5c64aa1b09a8d18"
     },
     "2025-09": {
-      "offset": 5209612,
+      "offset": 5209806,
       "length": 1577,
       "count": 2,
       "hash": "18d05405f2efe229"
     },
     "2025-08": {
-      "offset": 5211190,
+      "offset": 5211384,
       "length": 869,
       "count": 1,
       "hash": "2136c0ac6c07bcbd"
     },
     "2025-02": {
-      "offset": 5212060,
+      "offset": 5212254,
       "length": 1334,
       "count": 1,
       "hash": "2bfbfbdedaf4bdf8"
     },
     "2024-09": {
-      "offset": 5213395,
+      "offset": 5213589,
       "length": 1363,
       "count": 1,
       "hash": "4a72ae5d7d5672c7"
     },
     "2023-02": {
-      "offset": 5214759,
+      "offset": 5214953,
       "length": 637,
       "count": 1,
       "hash": "be464d1cde05e141"

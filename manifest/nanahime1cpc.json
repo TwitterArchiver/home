@@ -2,44 +2,44 @@
   "repo": "nanahime1cpc",
   "account": "nanahime1cpc",
   "source": "https://twitterarchiver.github.io/nanahime1cpc/accounts/nanahime1cpc/wayback_snapshots/index.json",
-  "etag": "\"6acb4f53-124a87\"",
-  "bytes": 1198727,
-  "generated": "2026-10-11T12:28:48Z",
+  "etag": "\"6b1ba1ba-12518a\"",
+  "bytes": 1200522,
+  "generated": "2026-12-13T21:06:53Z",
   "range": true,
-  "total": 1450,
+  "total": 1452,
   "months": {
     "2026-10": {
       "offset": 1,
-      "length": 296519,
-      "count": 363,
-      "hash": "bca4ab7f6c73e593"
+      "length": 298314,
+      "count": 365,
+      "hash": "242470c04b57580d"
     },
     "2026-09": {
-      "offset": 296521,
+      "offset": 298316,
       "length": 899771,
       "count": 1083,
       "hash": "d19a8b81fd355c46"
     },
     "2026-07": {
-      "offset": 1196293,
+      "offset": 1198088,
       "length": 496,
       "count": 1,
       "hash": "f66f4c1fa5cd4162"
     },
     "2026-06": {
-      "offset": 1196790,
+      "offset": 1198585,
       "length": 445,
       "count": 1,
       "hash": "db4aea90b76a1c40"
     },
     "2026-04": {
-      "offset": 1197236,
+      "offset": 1199031,
       "length": 470,
       "count": 1,
       "hash": "d5a40930d976f5b6"
     },
     "2026-01": {
-      "offset": 1197707,
+      "offset": 1199502,
       "length": 1019,
       "count": 1,
       "hash": "628e9d935020b60f"

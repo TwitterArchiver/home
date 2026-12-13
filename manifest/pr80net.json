@@ -2,32 +2,32 @@
   "repo": "pr80net",
   "account": "pr80net",
   "source": "https://twitterarchiver.github.io/pr80net/accounts/pr80net/wayback_snapshots/index.json",
-  "etag": "\"6acca4a1-9c97f\"",
-  "bytes": 641407,
-  "generated": "2026-10-18T10:39:23Z",
+  "etag": "\"6b1c3e94-a1d2b\"",
+  "bytes": 662827,
+  "generated": "2026-12-13T21:07:03Z",
   "range": true,
-  "total": 645,
+  "total": 667,
   "months": {
     "2026-10": {
       "offset": 1,
-      "length": 6913,
-      "count": 6,
-      "hash": "cab1da455465297c"
+      "length": 10541,
+      "count": 10,
+      "hash": "26c4e8d0b4401117"
     },
     "2026-09": {
-      "offset": 6915,
-      "length": 4984,
-      "count": 5,
-      "hash": "c900672733cb498c"
+      "offset": 10543,
+      "length": 13309,
+      "count": 13,
+      "hash": "c23a7fa853755cd5"
     },
     "2026-08": {
-      "offset": 11900,
-      "length": 506855,
-      "count": 520,
-      "hash": "809e6c09a60f31ae"
+      "offset": 23853,
+      "length": 516322,
+      "count": 530,
+      "hash": "ed4426ee32d71412"
     },
     "2026-07": {
-      "offset": 518756,
+      "offset": 540176,
       "length": 122650,
       "count": 114,
       "hash": "fdc871e2fd391998"

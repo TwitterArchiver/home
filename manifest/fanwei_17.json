@@ -2,41 +2,65 @@
   "repo": "fanwei_17",
   "account": "fanwei_17",
   "source": "https://twitterarchiver.github.io/fanwei_17/accounts/fanwei_17/wayback_snapshots/index.json",
-  "etag": "\"6ac759ab-a1230\"",
-  "bytes": 660016,
-  "generated": "2026-10-11T12:28:26Z",
+  "etag": "\"6b169a0c-d30f0\"",
+  "bytes": 864496,
+  "generated": "2026-12-13T21:06:09Z",
   "range": true,
-  "total": 785,
+  "total": 1026,
   "months": {
-    "2026-09": {
+    "2026-11": {
       "offset": 1,
-      "length": 88902,
-      "count": 108,
-      "hash": "8cfd6e0791e20453"
+      "length": 10567,
+      "count": 10,
+      "hash": "e0a5ef61ebb8a313"
+    },
+    "2026-10": {
+      "offset": 10569,
+      "length": 189691,
+      "count": 226,
+      "hash": "12818f73c1b8d654"
+    },
+    "2026-09": {
+      "offset": 200261,
+      "length": 91657,
+      "count": 111,
+      "hash": "52a8483b9fbbac6f"
     },
     "2026-08": {
-      "offset": 88904,
+      "offset": 291919,
       "length": 228413,
       "count": 263,
       "hash": "5d2e71951a01a7c1"
     },
     "2026-07": {
-      "offset": 317318,
+      "offset": 520333,
       "length": 214058,
       "count": 255,
       "hash": "4aadc06a26a5c170"
     },
     "2026-06": {
-      "offset": 531377,
+      "offset": 734392,
       "length": 127923,
       "count": 158,
       "hash": "c6b738c12bd1a125"
     },
+    "2026-05": {
+      "offset": 862316,
+      "length": 985,
+      "count": 1,
+      "hash": "dcf09e4cdec7eead"
+    },
     "2025-12": {
-      "offset": 659301,
+      "offset": 863302,
       "length": 714,
       "count": 1,
       "hash": "696a9b91f8ddeb48"
+    },
+    "2023-01": {
+      "offset": 864017,
+      "length": 478,
+      "count": 1,
+      "hash": "87b1c55a778d9019"
     }
   }
 }

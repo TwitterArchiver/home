@@ -2,50 +2,62 @@
   "repo": "ivan20221126",
   "account": "ivan20221126",
   "source": "https://twitterarchiver.github.io/ivan20221126/accounts/ivan20221126/wayback_snapshots/index.json",
-  "etag": "\"6ac8adf4-18385e\"",
-  "bytes": 1587294,
-  "generated": "2026-10-11T12:28:35Z",
+  "etag": "\"6b18a4f3-1fa5ac\"",
+  "bytes": 2074028,
+  "generated": "2026-12-13T21:06:31Z",
   "range": true,
-  "total": 1806,
+  "total": 2355,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 18843,
-      "count": 21,
-      "hash": "d758cf6eba8f9ab4"
+      "length": 26879,
+      "count": 31,
+      "hash": "397a34b2c08bfb82"
+    },
+    "2026-11": {
+      "offset": 26881,
+      "length": 195298,
+      "count": 216,
+      "hash": "33a2e1318b8a23c1"
+    },
+    "2026-10": {
+      "offset": 222180,
+      "length": 283398,
+      "count": 323,
+      "hash": "558bba046c460daf"
     },
     "2026-09": {
-      "offset": 18845,
+      "offset": 505579,
       "length": 323694,
       "count": 370,
       "hash": "7722830d3537b0c4"
     },
     "2026-08": {
-      "offset": 342540,
+      "offset": 829274,
       "length": 549133,
       "count": 625,
       "hash": "eb5385c7f424e182"
     },
     "2026-07": {
-      "offset": 891674,
+      "offset": 1378408,
       "length": 598182,
       "count": 684,
       "hash": "e74d592813036200"
     },
     "2026-06": {
-      "offset": 1489857,
+      "offset": 1976591,
       "length": 95168,
       "count": 104,
       "hash": "d7e96957e0e8eaa1"
     },
     "2026-05": {
-      "offset": 1585026,
+      "offset": 2071760,
       "length": 1257,
       "count": 1,
       "hash": "b3a7d928949588d5"
     },
     "2026-03": {
-      "offset": 1586284,
+      "offset": 2073018,
       "length": 1009,
       "count": 1,
       "hash": "248113b7282fbe84"

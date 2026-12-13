@@ -2,86 +2,98 @@
   "repo": "copper1234000",
   "account": "copper1234000",
   "source": "https://twitterarchiver.github.io/copper1234000/accounts/copper1234000/wayback_snapshots/index.json",
-  "etag": "\"6ac6abcc-c12d66\"",
-  "bytes": 12660070,
-  "generated": "2026-10-11T12:28:27Z",
+  "etag": "\"6b169fe9-d4299c\"",
+  "bytes": 13904284,
+  "generated": "2026-12-13T21:06:11Z",
   "range": true,
-  "total": 15064,
+  "total": 16566,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 85672,
-      "count": 98,
-      "hash": "1450dfed92efe2f7"
+      "length": 19707,
+      "count": 25,
+      "hash": "2e2143719b86be1b"
+    },
+    "2026-11": {
+      "offset": 19709,
+      "length": 840318,
+      "count": 1012,
+      "hash": "d99fa1664c74ae98"
+    },
+    "2026-10": {
+      "offset": 860028,
+      "length": 461986,
+      "count": 554,
+      "hash": "ec4bd4273c6fd041"
     },
     "2026-09": {
-      "offset": 85674,
-      "length": 850717,
-      "count": 1010,
-      "hash": "3c6a0628fd353fa2"
+      "offset": 1322015,
+      "length": 858081,
+      "count": 1019,
+      "hash": "8be610bc8e1beb50"
     },
     "2026-08": {
-      "offset": 936392,
+      "offset": 2180097,
       "length": 723674,
       "count": 847,
       "hash": "b6048bd77ad9f846"
     },
     "2026-07": {
-      "offset": 1660067,
+      "offset": 2903772,
       "length": 906691,
       "count": 1067,
       "hash": "4f8270e16ea960d5"
     },
     "2026-06": {
-      "offset": 2566759,
-      "length": 1635214,
+      "offset": 3810464,
+      "length": 1635383,
       "count": 1993,
-      "hash": "b621c2ba0eb1cdc8"
+      "hash": "097b49f711ae86e5"
     },
     "2026-05": {
-      "offset": 4201974,
-      "length": 1317571,
+      "offset": 5445848,
+      "length": 1317697,
       "count": 1580,
-      "hash": "44ec3869af4084d8"
+      "hash": "c4c9bfd412586268"
     },
     "2026-04": {
-      "offset": 5519546,
-      "length": 1266452,
+      "offset": 6763546,
+      "length": 1266536,
       "count": 1494,
-      "hash": "4e5e5effa6c89741"
+      "hash": "192c64ee149302fa"
     },
     "2026-03": {
-      "offset": 6785999,
+      "offset": 8030083,
       "length": 1761232,
       "count": 2075,
       "hash": "bfeb9c393feeee55"
     },
     "2026-02": {
-      "offset": 8547232,
+      "offset": 9791316,
       "length": 727061,
       "count": 828,
       "hash": "00f2b5b94eaa3d0f"
     },
     "2026-01": {
-      "offset": 9274294,
+      "offset": 10518378,
       "length": 880715,
       "count": 1056,
       "hash": "612898920b2dd6e8"
     },
     "2025-12": {
-      "offset": 10155010,
-      "length": 1186883,
+      "offset": 11399094,
+      "length": 1186948,
       "count": 1438,
-      "hash": "12996a9f3a8772c8"
+      "hash": "9b4ed900e802f2bf"
     },
     "2025-11": {
-      "offset": 11341894,
-      "length": 1309554,
+      "offset": 12586043,
+      "length": 1309619,
       "count": 1571,
-      "hash": "f757fdd0dc360f44"
+      "hash": "a175cc6eaea82bb3"
     },
     "2025-10": {
-      "offset": 12651449,
+      "offset": 13895663,
       "length": 8620,
       "count": 7,
       "hash": "97954993fbc9a849"

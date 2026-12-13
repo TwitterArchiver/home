@@ -2,11 +2,11 @@
   "repo": "ena1_mizuki",
   "account": "ena1_mizuki",
   "source": "https://twitterarchiver.github.io/ena1_mizuki/accounts/ena1_mizuki/wayback_snapshots/index.json",
-  "etag": "\"6ac76244-81359a\"",
-  "bytes": 8467866,
-  "generated": "2026-10-11T12:28:29Z",
+  "etag": "\"6b16a1e8-813b75\"",
+  "bytes": 8469365,
+  "generated": "2026-12-13T21:06:14Z",
   "range": true,
-  "total": 10622,
+  "total": 10624,
   "months": {
     "2026-08": {
       "offset": 1,
@@ -46,60 +46,60 @@
     },
     "2026-02": {
       "offset": 3424197,
-      "length": 1128096,
+      "length": 1128139,
       "count": 1438,
-      "hash": "23d394cbf58ff36b"
+      "hash": "30c3c64a3c26a9f5"
     },
     "2026-01": {
-      "offset": 4552294,
+      "offset": 4552337,
       "length": 1596108,
       "count": 1987,
       "hash": "d34a13729e7c052f"
     },
     "2025-12": {
-      "offset": 6148403,
-      "length": 1305289,
-      "count": 1692,
-      "hash": "e9cf0a9fa2df2675"
+      "offset": 6148446,
+      "length": 1306745,
+      "count": 1694,
+      "hash": "2899a31e6e022087"
     },
     "2025-11": {
-      "offset": 7453693,
+      "offset": 7455192,
       "length": 359268,
       "count": 440,
       "hash": "0b5638c1f6be704f"
     },
     "2025-10": {
-      "offset": 7812962,
+      "offset": 7814461,
       "length": 196193,
       "count": 246,
       "hash": "b1be84014a66cac9"
     },
     "2025-09": {
-      "offset": 8009156,
+      "offset": 8010655,
       "length": 204456,
       "count": 268,
       "hash": "6c3c5354bbc32a2d"
     },
     "2025-08": {
-      "offset": 8213613,
+      "offset": 8215112,
       "length": 180270,
       "count": 217,
       "hash": "1c7f753ecee51a35"
     },
     "2025-07": {
-      "offset": 8393884,
+      "offset": 8395383,
       "length": 33311,
       "count": 35,
       "hash": "d059347c2358bac5"
     },
     "2025-06": {
-      "offset": 8427196,
+      "offset": 8428695,
       "length": 39761,
       "count": 44,
       "hash": "8252875ed20c8028"
     },
     "2024-08": {
-      "offset": 8466958,
+      "offset": 8468457,
       "length": 907,
       "count": 1,
       "hash": "43d069920174af5e"

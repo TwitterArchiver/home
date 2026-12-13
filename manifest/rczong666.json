@@ -2,74 +2,80 @@
   "repo": "rczong666",
   "account": "rczong666",
   "source": "https://twitterarchiver.github.io/rczong666/accounts/rczong666/wayback_snapshots/index.json",
-  "etag": "\"6acd5add-9409d\"",
-  "bytes": 606365,
-  "generated": "2026-10-18T10:39:31Z",
+  "etag": "\"6b1cf405-a66a0\"",
+  "bytes": 681632,
+  "generated": "2026-12-13T21:07:09Z",
   "range": true,
-  "total": 593,
+  "total": 656,
   "months": {
-    "2026-10": {
+    "2026-11": {
       "offset": 1,
-      "length": 20140,
-      "count": 19,
-      "hash": "cd7e31663c393e04"
+      "length": 7175,
+      "count": 7,
+      "hash": "e8490ac0517ee1d6"
+    },
+    "2026-10": {
+      "offset": 7177,
+      "length": 88231,
+      "count": 75,
+      "hash": "0effe3b27df03873"
     },
     "2026-09": {
-      "offset": 20142,
+      "offset": 95409,
       "length": 44550,
       "count": 45,
       "hash": "24de07579902165f"
     },
     "2026-08": {
-      "offset": 64693,
+      "offset": 139960,
       "length": 4274,
       "count": 4,
       "hash": "092e165d6bd31652"
     },
     "2026-07": {
-      "offset": 68968,
+      "offset": 144235,
       "length": 8499,
       "count": 8,
       "hash": "d91af26103098b57"
     },
     "2026-06": {
-      "offset": 77468,
+      "offset": 152735,
       "length": 7592,
       "count": 7,
       "hash": "8c1cc5b0ea2123a5"
     },
     "2026-05": {
-      "offset": 85061,
+      "offset": 160328,
       "length": 24178,
       "count": 21,
       "hash": "940bbce448a89df7"
     },
     "2026-04": {
-      "offset": 109240,
+      "offset": 184507,
       "length": 180426,
       "count": 172,
       "hash": "dcd4fc57201a7f5e"
     },
     "2026-03": {
-      "offset": 289667,
+      "offset": 364934,
       "length": 131673,
       "count": 133,
       "hash": "2b68aaa5a138574c"
     },
     "2026-02": {
-      "offset": 421341,
+      "offset": 496608,
       "length": 80217,
       "count": 77,
       "hash": "e36362860940f388"
     },
     "2026-01": {
-      "offset": 501559,
+      "offset": 576826,
       "length": 21412,
       "count": 19,
       "hash": "e1c382982865943c"
     },
     "2025-12": {
-      "offset": 522972,
+      "offset": 598239,
       "length": 83392,
       "count": 88,
       "hash": "e2badbbe19dfa2b0"

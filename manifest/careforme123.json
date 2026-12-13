@@ -2,9 +2,9 @@
   "repo": "careforme123",
   "account": "careforme123",
   "source": "https://twitterarchiver.github.io/careforme123/accounts/careforme123/wayback_snapshots/index.json",
-  "etag": "\"6ac60915-2729ce\"",
-  "bytes": 2566606,
-  "generated": "2026-10-11T12:28:19Z",
+  "etag": "\"6b15da09-272a0f\"",
+  "bytes": 2566671,
+  "generated": "2026-12-13T21:05:59Z",
   "range": true,
   "total": 2671,
   "months": {
@@ -22,54 +22,54 @@
     },
     "2026-08": {
       "offset": 112107,
-      "length": 160244,
+      "length": 160309,
       "count": 166,
-      "hash": "a3a02681c69654cd"
+      "hash": "a1d9942043e7b9fa"
     },
     "2026-07": {
-      "offset": 272352,
+      "offset": 272417,
       "length": 204662,
       "count": 198,
       "hash": "8c044b91f505a8d7"
     },
     "2026-06": {
-      "offset": 477015,
+      "offset": 477080,
       "length": 646655,
       "count": 653,
       "hash": "6e24c37802e6f609"
     },
     "2026-05": {
-      "offset": 1123671,
+      "offset": 1123736,
       "length": 1340245,
       "count": 1411,
       "hash": "5fc108d5b690bf13"
     },
     "2026-04": {
-      "offset": 2463917,
+      "offset": 2463982,
       "length": 100126,
       "count": 121,
       "hash": "1a06954fb6ae3356"
     },
     "2026-02": {
-      "offset": 2564044,
+      "offset": 2564109,
       "length": 627,
       "count": 1,
       "hash": "73c253873d90d235"
     },
     "2026-01": {
-      "offset": 2564672,
+      "offset": 2564737,
       "length": 460,
       "count": 1,
       "hash": "b0eb0439253b8cac"
     },
     "2025-11": {
-      "offset": 2565133,
+      "offset": 2565198,
       "length": 461,
       "count": 1,
       "hash": "ed9d42ec0f8979b4"
     },
     "2024-10": {
-      "offset": 2565595,
+      "offset": 2565660,
       "length": 1010,
       "count": 1,
       "hash": "b51697dd8956328f"

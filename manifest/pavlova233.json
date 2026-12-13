@@ -2,44 +2,56 @@
   "repo": "pavlova233",
   "account": "pavlova233",
   "source": "https://twitterarchiver.github.io/pavlova233/accounts/pavlova233/wayback_snapshots/index.json",
-  "etag": "\"6acbdbd1-89257\"",
-  "bytes": 561751,
-  "generated": "2026-10-18T10:39:18Z",
+  "etag": "\"6b1c3b80-9a592\"",
+  "bytes": 632210,
+  "generated": "2026-12-13T21:06:58Z",
   "range": true,
-  "total": 643,
+  "total": 710,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 22275,
-      "count": 24,
-      "hash": "6bd758435868d0bc"
+      "length": 10141,
+      "count": 11,
+      "hash": "cd426893cc883fd0"
+    },
+    "2026-11": {
+      "offset": 10143,
+      "length": 34325,
+      "count": 33,
+      "hash": "ba9330b2d6a04d02"
+    },
+    "2026-10": {
+      "offset": 44469,
+      "length": 43703,
+      "count": 46,
+      "hash": "9e2f5edc14aaa3ae"
     },
     "2026-09": {
-      "offset": 22277,
-      "length": 117644,
-      "count": 128,
-      "hash": "b00453284c7a41bd"
+      "offset": 88173,
+      "length": 122142,
+      "count": 129,
+      "hash": "53ce76b9498dd31a"
     },
     "2026-08": {
-      "offset": 139922,
-      "length": 135008,
+      "offset": 210316,
+      "length": 135073,
       "count": 156,
-      "hash": "c0ffd5df3699ee80"
+      "hash": "86468924d3830634"
     },
     "2026-07": {
-      "offset": 274931,
+      "offset": 345390,
       "length": 278434,
       "count": 328,
       "hash": "af6c85ecc3f0ce4f"
     },
     "2026-06": {
-      "offset": 553366,
+      "offset": 623825,
       "length": 7703,
       "count": 6,
       "hash": "b8717e25ed5ee87b"
     },
     "2026-05": {
-      "offset": 561070,
+      "offset": 631529,
       "length": 680,
       "count": 1,
       "hash": "efd8c62f7d859d3a"

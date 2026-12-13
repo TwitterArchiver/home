@@ -2,35 +2,53 @@
   "repo": "mrsksyrx_xl",
   "account": "mrsksyrx_xl",
   "source": "https://twitterarchiver.github.io/mrsksyrx_xl/accounts/mrsksyrx_xl/wayback_snapshots/index.json",
-  "etag": "\"6acb4dbf-3669e\"",
-  "bytes": 222878,
-  "generated": "2026-10-11T12:28:47Z",
+  "etag": "\"6b1ba1a4-af0e9\"",
+  "bytes": 717033,
+  "generated": "2026-12-13T21:06:56Z",
   "range": true,
-  "total": 264,
+  "total": 802,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 33189,
-      "count": 39,
-      "hash": "0cf0ae1d66888005"
+      "length": 44502,
+      "count": 46,
+      "hash": "c242b8077c639ced"
+    },
+    "2026-11": {
+      "offset": 44504,
+      "length": 330337,
+      "count": 355,
+      "hash": "cc2007ce92288717"
+    },
+    "2026-10": {
+      "offset": 374842,
+      "length": 150823,
+      "count": 174,
+      "hash": "1d52d61e3af275ec"
     },
     "2026-09": {
-      "offset": 33191,
+      "offset": 525666,
       "length": 80249,
       "count": 96,
       "hash": "4749a592579312d2"
     },
     "2026-08": {
-      "offset": 113441,
-      "length": 54570,
-      "count": 63,
-      "hash": "c0cf7e0daab7cd9a"
+      "offset": 605916,
+      "length": 55612,
+      "count": 64,
+      "hash": "901f37ec5aadeae8"
     },
     "2026-07": {
-      "offset": 168012,
+      "offset": 661529,
       "length": 54865,
       "count": 66,
       "hash": "c4d5dccb7b95cab2"
+    },
+    "2026-01": {
+      "offset": 716395,
+      "length": 637,
+      "count": 1,
+      "hash": "5a8515999405323e"
     }
   }
 }

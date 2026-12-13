@@ -2,56 +2,56 @@
   "repo": "safrerkv",
   "account": "safrerkv",
   "source": "https://twitterarchiver.github.io/safrerkv/accounts/safrerkv/wayback_snapshots/index.json",
-  "etag": "\"6acd5f5c-45e8de\"",
-  "bytes": 4581598,
-  "generated": "2026-10-18T10:39:36Z",
+  "etag": "\"6b1d7f56-4e4715\"",
+  "bytes": 5130005,
+  "generated": "2026-12-13T21:07:13Z",
   "range": true,
-  "total": 5890,
+  "total": 6590,
   "months": {
     "2026-10": {
       "offset": 1,
-      "length": 1623164,
-      "count": 2110,
-      "hash": "23b6011af774caa9"
+      "length": 2090670,
+      "count": 2703,
+      "hash": "0acd6ef2c2d0a81b"
     },
     "2026-09": {
-      "offset": 1623166,
-      "length": 1771226,
-      "count": 2270,
-      "hash": "0c2cd2c9abcc87b8"
+      "offset": 2090672,
+      "length": 1852127,
+      "count": 2377,
+      "hash": "8410a01c0b2343be"
     },
     "2026-08": {
-      "offset": 3394393,
+      "offset": 3942800,
       "length": 1092745,
       "count": 1395,
       "hash": "c6744df34628e2a3"
     },
     "2026-07": {
-      "offset": 4487139,
+      "offset": 5035546,
       "length": 91117,
       "count": 110,
       "hash": "b49ee8d15024b1d2"
     },
     "2026-02": {
-      "offset": 4578257,
+      "offset": 5126664,
       "length": 1892,
       "count": 2,
       "hash": "ba7902316158a2f4"
     },
     "2023-04": {
-      "offset": 4580150,
+      "offset": 5128557,
       "length": 469,
       "count": 1,
       "hash": "96a8c054d8ae08ce"
     },
     "2022-09": {
-      "offset": 4580620,
+      "offset": 5129027,
       "length": 469,
       "count": 1,
       "hash": "8057bf6f655955b2"
     },
     "2017-11": {
-      "offset": 4581090,
+      "offset": 5129497,
       "length": 507,
       "count": 1,
       "hash": "6c41a1eb11038abf"

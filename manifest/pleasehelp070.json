@@ -2,9 +2,9 @@
   "repo": "pleasehelp070",
   "account": "pleasehelp070",
   "source": "https://twitterarchiver.github.io/pleasehelp070/accounts/pleasehelp070/wayback_snapshots/index.json",
-  "etag": "\"6acca59f-14e00c\"",
-  "bytes": 1368076,
-  "generated": "2026-10-18T10:39:21Z",
+  "etag": "\"6b1c3f48-14e037\"",
+  "bytes": 1368119,
+  "generated": "2026-12-13T21:07:01Z",
   "range": true,
   "total": 1635,
   "months": {
@@ -22,54 +22,54 @@
     },
     "2026-05": {
       "offset": 43225,
-      "length": 611807,
+      "length": 611850,
       "count": 720,
-      "hash": "df0bf7d31afa9108"
+      "hash": "3eae3696dbd946a4"
     },
     "2026-04": {
-      "offset": 655033,
+      "offset": 655076,
       "length": 546305,
       "count": 647,
       "hash": "12b0fcabcf27b04f"
     },
     "2026-03": {
-      "offset": 1201339,
+      "offset": 1201382,
       "length": 161391,
       "count": 206,
       "hash": "c60639a47c976d7f"
     },
     "2026-02": {
-      "offset": 1362731,
+      "offset": 1362774,
       "length": 1435,
       "count": 3,
       "hash": "6b8de24794361f62"
     },
     "2025-11": {
-      "offset": 1364167,
+      "offset": 1364210,
       "length": 510,
       "count": 1,
       "hash": "064947de4d2898e6"
     },
     "2025-08": {
-      "offset": 1364678,
+      "offset": 1364721,
       "length": 456,
       "count": 1,
       "hash": "57d7a91e863c92e6"
     },
     "2025-04": {
-      "offset": 1365135,
+      "offset": 1365178,
       "length": 844,
       "count": 1,
       "hash": "7e9992fb48f9c6fa"
     },
     "2024-04": {
-      "offset": 1365980,
+      "offset": 1366023,
       "length": 1288,
       "count": 1,
       "hash": "fe3a43edc2e6b503"
     },
     "2022-06": {
-      "offset": 1367269,
+      "offset": 1367312,
       "length": 806,
       "count": 1,
       "hash": "d867e10692737805"

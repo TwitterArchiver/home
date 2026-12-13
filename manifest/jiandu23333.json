@@ -2,50 +2,68 @@
   "repo": "jiandu23333",
   "account": "jiandu23333",
   "source": "https://twitterarchiver.github.io/jiandu23333/accounts/jiandu23333/wayback_snapshots/index.json",
-  "etag": "\"6ac8aee2-84f8d\"",
-  "bytes": 544653,
-  "generated": "2026-10-11T12:28:35Z",
+  "etag": "\"6b18a53b-93527\"",
+  "bytes": 603431,
+  "generated": "2026-12-13T21:06:30Z",
   "range": true,
-  "total": 617,
+  "total": 680,
   "months": {
-    "2026-09": {
+    "2026-12": {
       "offset": 1,
+      "length": 4715,
+      "count": 4,
+      "hash": "0d2d6a0602341f33"
+    },
+    "2026-11": {
+      "offset": 4717,
+      "length": 48692,
+      "count": 53,
+      "hash": "55082a2b6b2f233e"
+    },
+    "2026-10": {
+      "offset": 53410,
+      "length": 5368,
+      "count": 6,
+      "hash": "f843b082e7695709"
+    },
+    "2026-09": {
+      "offset": 58779,
       "length": 19305,
       "count": 21,
       "hash": "5f24cf6087e52091"
     },
     "2026-08": {
-      "offset": 19307,
+      "offset": 78085,
       "length": 45896,
       "count": 51,
       "hash": "7f33a246af8b70b3"
     },
     "2026-07": {
-      "offset": 65204,
+      "offset": 123982,
       "length": 12766,
       "count": 14,
       "hash": "45c9f9106bfa1f54"
     },
     "2026-06": {
-      "offset": 77971,
+      "offset": 136749,
       "length": 119953,
       "count": 130,
       "hash": "d0319545a8534e7b"
     },
     "2026-05": {
-      "offset": 197925,
+      "offset": 256703,
       "length": 344587,
       "count": 398,
       "hash": "e5ca345c642811c8"
     },
     "2026-04": {
-      "offset": 542513,
+      "offset": 601291,
       "length": 995,
       "count": 2,
       "hash": "81168fc2fe0cbba0"
     },
     "2026-03": {
-      "offset": 543509,
+      "offset": 602287,
       "length": 1143,
       "count": 1,
       "hash": "94ff99289326c9d6"

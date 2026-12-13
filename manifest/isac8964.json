@@ -2,9 +2,9 @@
   "repo": "isac8964",
   "account": "isac8964",
   "source": "https://twitterarchiver.github.io/isac8964/accounts/isac8964/wayback_snapshots/index.json",
-  "etag": "\"6a90cd4e-7a9e8\"",
-  "bytes": 502248,
-  "generated": "2026-08-29T01:25:15Z",
+  "etag": "\"6b18a26b-7aa29\"",
+  "bytes": 502313,
+  "generated": "2026-12-13T21:06:27Z",
   "range": true,
   "total": 584,
   "months": {
@@ -16,48 +16,48 @@
     },
     "2026-07": {
       "offset": 168062,
-      "length": 284693,
+      "length": 284758,
       "count": 323,
-      "hash": "6c5b67262d4fc10b"
+      "hash": "05d5fe8e583699a7"
     },
     "2026-06": {
-      "offset": 452756,
+      "offset": 452821,
       "length": 34005,
       "count": 37,
       "hash": "bbd34f6780e029ab"
     },
     "2026-05": {
-      "offset": 486762,
+      "offset": 486827,
       "length": 12046,
       "count": 14,
       "hash": "aa35b432cd56e544"
     },
     "2026-01": {
-      "offset": 498809,
+      "offset": 498874,
       "length": 502,
       "count": 1,
       "hash": "28dfa85a4f921cc7"
     },
     "2025-08": {
-      "offset": 499312,
+      "offset": 499377,
       "length": 539,
       "count": 1,
       "hash": "857964f6f35f65f7"
     },
     "2025-05": {
-      "offset": 499852,
+      "offset": 499917,
       "length": 614,
       "count": 1,
       "hash": "3a99eac761ab5afa"
     },
     "2025-02": {
-      "offset": 500467,
+      "offset": 500532,
       "length": 1193,
       "count": 1,
       "hash": "7258180390fd1e26"
     },
     "2023-09": {
-      "offset": 501661,
+      "offset": 501726,
       "length": 586,
       "count": 1,
       "hash": "df7b65920b54eecc"

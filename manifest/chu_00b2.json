@@ -2,50 +2,56 @@
   "repo": "chu_00b2",
   "account": "chu_00b2",
   "source": "https://twitterarchiver.github.io/chu_00b2/accounts/chu_00b2/wayback_snapshots/index.json",
-  "etag": "\"6ac6a27c-9041f\"",
-  "bytes": 590879,
-  "generated": "2026-10-11T12:28:18Z",
+  "etag": "\"6b15d9cf-12ec81\"",
+  "bytes": 1240193,
+  "generated": "2026-12-13T21:05:58Z",
   "range": true,
-  "total": 665,
+  "total": 1366,
   "months": {
-    "2026-10": {
+    "2026-11": {
       "offset": 1,
-      "length": 33291,
-      "count": 37,
-      "hash": "df1cc4edeadedf1c"
+      "length": 158251,
+      "count": 171,
+      "hash": "88e5a65bbf0c16f2"
+    },
+    "2026-10": {
+      "offset": 158253,
+      "length": 523752,
+      "count": 566,
+      "hash": "678f40473d583107"
     },
     "2026-09": {
-      "offset": 33293,
+      "offset": 682006,
       "length": 146386,
       "count": 171,
       "hash": "26779857604a9967"
     },
     "2026-08": {
-      "offset": 179680,
+      "offset": 828393,
       "length": 245879,
       "count": 264,
       "hash": "23f9a192c7952715"
     },
     "2026-07": {
-      "offset": 425560,
+      "offset": 1074273,
       "length": 105697,
       "count": 121,
       "hash": "abe5b73b77267675"
     },
     "2026-06": {
-      "offset": 531258,
-      "length": 58528,
-      "count": 70,
-      "hash": "d74086f48856dff5"
+      "offset": 1179971,
+      "length": 59129,
+      "count": 71,
+      "hash": "3ddf05492959bbe0"
     },
     "2026-05": {
-      "offset": 589787,
+      "offset": 1239101,
       "length": 578,
       "count": 1,
       "hash": "7d84fdc703ed45b0"
     },
     "2021-10": {
-      "offset": 590366,
+      "offset": 1239680,
       "length": 512,
       "count": 1,
       "hash": "d975d1d7d4cdcc9b"

@@ -2,80 +2,86 @@
   "repo": "lckmtfdesu",
   "account": "lckmtfdesu",
   "source": "https://twitterarchiver.github.io/lckmtfdesu/accounts/lckmtfdesu/wayback_snapshots/index.json",
-  "etag": "\"6ac9f9f1-33c40b\"",
-  "bytes": 3392523,
-  "generated": "2026-10-11T12:28:40Z",
+  "etag": "\"6b196eb4-37a7b5\"",
+  "bytes": 3647413,
+  "generated": "2026-12-13T21:06:48Z",
   "range": true,
-  "total": 4141,
+  "total": 4404,
   "months": {
-    "2026-10": {
+    "2026-11": {
       "offset": 1,
-      "length": 108276,
-      "count": 122,
-      "hash": "2a338058d5db83e9"
+      "length": 25794,
+      "count": 33,
+      "hash": "bc8dd3d8a04aa00a"
+    },
+    "2026-10": {
+      "offset": 25796,
+      "length": 334397,
+      "count": 349,
+      "hash": "61623e7a2633d578"
     },
     "2026-09": {
-      "offset": 108278,
-      "length": 234256,
-      "count": 273,
-      "hash": "b0dfa95e2db40bd4"
+      "offset": 360194,
+      "length": 237230,
+      "count": 276,
+      "hash": "c0fbe6dce2d69349"
     },
     "2026-08": {
-      "offset": 342535,
+      "offset": 597425,
       "length": 218497,
       "count": 244,
       "hash": "79c951e2bdb87b37"
     },
     "2026-07": {
-      "offset": 561033,
+      "offset": 815923,
       "length": 739515,
       "count": 893,
       "hash": "5a831b31c99cd2c0"
     },
     "2026-06": {
-      "offset": 1300549,
+      "offset": 1555439,
       "length": 653943,
       "count": 802,
       "hash": "cecf2952d7231602"
     },
     "2026-05": {
-      "offset": 1954493,
+      "offset": 2209383,
       "length": 967065,
       "count": 1199,
       "hash": "57c4abaf84165757"
     },
     "2026-04": {
-      "offset": 2921559,
+      "offset": 3176449,
       "length": 466594,
       "count": 603,
       "hash": "e19c59989fc33c2a"
     },
     "2026-02": {
-      "offset": 3388154,
+      "offset": 3643044,
       "length": 616,
       "count": 1,
       "hash": "2a85663c3f038147"
     },
     "2023-03": {
-      "offset": 3388771,
+      "offset": 3643661,
       "length": 1142,
       "count": 1,
       "hash": "7495dfd03832b334"
     },
     "2022-06": {
-      "offset": 3389914,
+      "offset": 3644804,
       "length": 812,
       "count": 1,
       "hash": "1cb5034045bb7668"
     },
     "2021-10": {
-      "offset": 3390727,
+      "offset": 3645617,
       "length": 1258,
       "count": 1,
       "hash": "f39d596d02fed786"
     },
     "2018-10": {
-      "offset": 3391986,
+      "offset": 3646876,
       "length": 536,
       "count": 1,
       "hash": "d841c712dd9928bb"

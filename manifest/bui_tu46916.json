@@ -2,9 +2,9 @@
   "repo": "bui_tu46916",
   "account": "bui_tu46916",
   "source": "https://twitterarchiver.github.io/bui_tu46916/accounts/bui_tu46916/wayback_snapshots/index.json",
-  "etag": "\"6ac60845-208d1f\"",
-  "bytes": 2133279,
-  "generated": "2026-10-11T12:28:17Z",
+  "etag": "\"6b15d969-208f68\"",
+  "bytes": 2133864,
+  "generated": "2026-12-13T21:06:03Z",
   "range": true,
   "total": 2707,
   "months": {
@@ -22,54 +22,54 @@
     },
     "2026-08": {
       "offset": 248240,
-      "length": 264346,
+      "length": 264411,
       "count": 329,
-      "hash": "744df6979e047d17"
+      "hash": "8b2db2477916f206"
     },
     "2026-07": {
-      "offset": 512587,
-      "length": 297840,
+      "offset": 512652,
+      "length": 297970,
       "count": 379,
-      "hash": "d58f36c174573468"
+      "hash": "9ad23e89eabe0046"
     },
     "2026-06": {
-      "offset": 810428,
+      "offset": 810623,
       "length": 158427,
       "count": 195,
       "hash": "d025e6b98f5fc218"
     },
     "2026-05": {
-      "offset": 968856,
+      "offset": 969051,
       "length": 233542,
       "count": 282,
       "hash": "746ff5d78190da44"
     },
     "2026-04": {
-      "offset": 1202399,
-      "length": 457198,
+      "offset": 1202594,
+      "length": 457393,
       "count": 588,
-      "hash": "517f0474be3a9dbf"
+      "hash": "3e02272fb619c230"
     },
     "2026-03": {
-      "offset": 1659598,
-      "length": 471352,
+      "offset": 1659988,
+      "length": 471547,
       "count": 620,
-      "hash": "8d7fc69e57b634b1"
+      "hash": "842713150f168ec9"
     },
     "2026-02": {
-      "offset": 2130951,
+      "offset": 2131536,
       "length": 1362,
       "count": 3,
       "hash": "69223fbe3b78605a"
     },
     "2025-10": {
-      "offset": 2132314,
+      "offset": 2132899,
       "length": 485,
       "count": 1,
       "hash": "8a4884a08cfe8f2a"
     },
     "2023-01": {
-      "offset": 2132800,
+      "offset": 2133385,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"

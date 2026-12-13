@@ -2,11 +2,11 @@
   "repo": "seeFvn",
   "account": "seeFvn",
   "source": "https://twitterarchiver.github.io/seeFvn/accounts/seeFvn/wayback_snapshots/index.json",
-  "etag": "\"6acd5ff5-2af20e\"",
-  "bytes": 2814478,
-  "generated": "2026-10-18T10:39:35Z",
+  "etag": "\"6b1d7fe9-2b027a\"",
+  "bytes": 2818682,
+  "generated": "2026-12-13T21:07:13Z",
   "range": true,
-  "total": 3329,
+  "total": 3333,
   "months": {
     "2026-10": {
       "offset": 1,
@@ -16,60 +16,60 @@
     },
     "2026-09": {
       "offset": 97556,
-      "length": 521450,
-      "count": 586,
-      "hash": "3836436c76b3d4b0"
+      "length": 525128,
+      "count": 590,
+      "hash": "b4ff91067f86751c"
     },
     "2026-08": {
-      "offset": 619007,
+      "offset": 622685,
       "length": 229712,
       "count": 241,
       "hash": "ee213f874fb4ba41"
     },
     "2026-07": {
-      "offset": 848720,
+      "offset": 852398,
       "length": 429745,
       "count": 490,
       "hash": "3189898a0ab0d84f"
     },
     "2026-06": {
-      "offset": 1278466,
+      "offset": 1282144,
       "length": 495932,
       "count": 592,
       "hash": "804f645c42f5a6b5"
     },
     "2026-05": {
-      "offset": 1774399,
+      "offset": 1778077,
       "length": 357482,
       "count": 417,
       "hash": "00cec954f2c3034c"
     },
     "2026-04": {
-      "offset": 2131882,
+      "offset": 2135560,
       "length": 115296,
       "count": 141,
       "hash": "2c654f821418815e"
     },
     "2026-03": {
-      "offset": 2247179,
-      "length": 280474,
+      "offset": 2250857,
+      "length": 281000,
       "count": 354,
-      "hash": "af638b26d081b7ba"
+      "hash": "56709cd6f6d3bf16"
     },
     "2026-02": {
-      "offset": 2527654,
+      "offset": 2531858,
       "length": 74361,
       "count": 97,
       "hash": "00311ad7904279b7"
     },
     "2026-01": {
-      "offset": 2602016,
+      "offset": 2606220,
       "length": 201416,
       "count": 281,
       "hash": "8540b24f31a0ed55"
     },
     "2025-12": {
-      "offset": 2803433,
+      "offset": 2807637,
       "length": 11044,
       "count": 16,
       "hash": "9ec2dea1ff966575"

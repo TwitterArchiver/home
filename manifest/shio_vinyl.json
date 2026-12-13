@@ -2,74 +2,86 @@
   "repo": "shio_vinyl",
   "account": "shio_vinyl",
   "source": "https://twitterarchiver.github.io/shio_vinyl/accounts/shio_vinyl/wayback_snapshots/index.json",
-  "etag": "\"6acdf888-c1cb4\"",
-  "bytes": 793780,
-  "generated": "2026-10-18T10:39:36Z",
+  "etag": "\"6b1d7ef1-f98a5\"",
+  "bytes": 1022117,
+  "generated": "2026-12-13T21:07:16Z",
   "range": true,
-  "total": 794,
+  "total": 1012,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 54223,
-      "count": 55,
-      "hash": "20015644a2b4dd72"
+      "length": 24041,
+      "count": 26,
+      "hash": "036a870fe164a559"
+    },
+    "2026-11": {
+      "offset": 24043,
+      "length": 66169,
+      "count": 59,
+      "hash": "a9ba09cce93938cb"
+    },
+    "2026-10": {
+      "offset": 90213,
+      "length": 192348,
+      "count": 188,
+      "hash": "0c3568ba015ac164"
     },
     "2026-09": {
-      "offset": 54225,
+      "offset": 282562,
       "length": 260053,
       "count": 273,
       "hash": "8b4decce1fb30d98"
     },
     "2026-08": {
-      "offset": 314279,
+      "offset": 542616,
       "length": 11307,
       "count": 11,
       "hash": "e9eee5851f147c46"
     },
     "2026-07": {
-      "offset": 325587,
+      "offset": 553924,
       "length": 41650,
       "count": 40,
       "hash": "e4b4a8051618c4c4"
     },
     "2026-06": {
-      "offset": 367238,
+      "offset": 595575,
       "length": 168558,
       "count": 167,
       "hash": "9d8b3de4fc393fc7"
     },
     "2026-05": {
-      "offset": 535797,
+      "offset": 764134,
       "length": 91561,
       "count": 81,
       "hash": "2d2a867a6f913481"
     },
     "2026-04": {
-      "offset": 627359,
+      "offset": 855696,
       "length": 56984,
       "count": 59,
       "hash": "7b9e90d708947470"
     },
     "2026-03": {
-      "offset": 684344,
+      "offset": 912681,
       "length": 25567,
       "count": 26,
       "hash": "e9bb1799f24200d1"
     },
     "2026-02": {
-      "offset": 709912,
+      "offset": 938249,
       "length": 40564,
       "count": 41,
       "hash": "e3b31516ca2cba04"
     },
     "2026-01": {
-      "offset": 750477,
+      "offset": 978814,
       "length": 27282,
       "count": 24,
       "hash": "3ab5c7ebc5457f11"
     },
     "2025-12": {
-      "offset": 777760,
+      "offset": 1006097,
       "length": 16019,
       "count": 17,
       "hash": "2f14f7189022ee71"

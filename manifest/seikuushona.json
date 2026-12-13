@@ -2,74 +2,74 @@
   "repo": "seikuushona",
   "account": "seikuushona",
   "source": "https://twitterarchiver.github.io/seikuushona/accounts/seikuushona/wayback_snapshots/index.json",
-  "etag": "\"6acdf830-1f9b87\"",
-  "bytes": 2071431,
-  "generated": "2026-10-18T10:39:36Z",
+  "etag": "\"6b1d7dd8-1f9c8d\"",
+  "bytes": 2071693,
+  "generated": "2026-12-13T21:07:15Z",
   "range": true,
   "total": 2364,
   "months": {
     "2026-10": {
       "offset": 1,
-      "length": 331869,
+      "length": 332131,
       "count": 361,
-      "hash": "4b31eece827a05a5"
+      "hash": "8e47f81010c47eca"
     },
     "2026-09": {
-      "offset": 331871,
+      "offset": 332133,
       "length": 314067,
       "count": 349,
       "hash": "19e4b600d4f21b62"
     },
     "2026-08": {
-      "offset": 645939,
+      "offset": 646201,
       "length": 822001,
       "count": 927,
       "hash": "c903a300dbea5553"
     },
     "2026-07": {
-      "offset": 1467941,
+      "offset": 1468203,
       "length": 241729,
       "count": 301,
       "hash": "55a4a5d006568d02"
     },
     "2026-06": {
-      "offset": 1709671,
+      "offset": 1709933,
       "length": 178102,
       "count": 214,
       "hash": "07da96c03f83581d"
     },
     "2026-05": {
-      "offset": 1887774,
+      "offset": 1888036,
       "length": 66361,
       "count": 73,
       "hash": "a0380b117c43ae2d"
     },
     "2026-04": {
-      "offset": 1954136,
+      "offset": 1954398,
       "length": 115244,
       "count": 135,
       "hash": "a1ea338ce8f7cc38"
     },
     "2026-02": {
-      "offset": 2069381,
+      "offset": 2069643,
       "length": 541,
       "count": 1,
       "hash": "72464542b7caf853"
     },
     "2026-01": {
-      "offset": 2069923,
+      "offset": 2070185,
       "length": 475,
       "count": 1,
       "hash": "dfad853ffc6c6c66"
     },
     "2017-11": {
-      "offset": 2070399,
+      "offset": 2070661,
       "length": 567,
       "count": 1,
       "hash": "cd144e6df63b6b0f"
     },
     "2012-10": {
-      "offset": 2070967,
+      "offset": 2071229,
       "length": 463,
       "count": 1,
       "hash": "2f49540ea1c7f76f"
