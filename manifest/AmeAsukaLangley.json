@@ -2,80 +2,86 @@
   "repo": "AmeAsukaLangley",
   "account": "AmeAsukaLangley",
   "source": "https://twitterarchiver.github.io/AmeAsukaLangley/accounts/AmeAsukaLangley/wayback_snapshots/index.json",
-  "etag": "\"6b0da22d-4180e4\"",
-  "bytes": 4292836,
-  "generated": "2026-12-06T15:23:52Z",
+  "etag": "\"6b231021-461873\"",
+  "bytes": 4593779,
+  "generated": "2026-12-20T11:47:53Z",
   "range": true,
-  "total": 5161,
+  "total": 5519,
   "months": {
-    "2026-11": {
+    "2026-12": {
       "offset": 1,
-      "length": 867108,
-      "count": 1039,
-      "hash": "f95f3c643684ad39"
+      "length": 251031,
+      "count": 296,
+      "hash": "da106c8811bdcf50"
+    },
+    "2026-11": {
+      "offset": 251033,
+      "length": 915890,
+      "count": 1100,
+      "hash": "7418155c117dd8ee"
     },
     "2026-10": {
-      "offset": 867110,
+      "offset": 1166924,
       "length": 384202,
       "count": 448,
       "hash": "5b62e5fc54b735a8"
     },
     "2026-09": {
-      "offset": 1251313,
-      "length": 426679,
-      "count": 517,
-      "hash": "e8472fbed84034a9"
+      "offset": 1551127,
+      "length": 427808,
+      "count": 518,
+      "hash": "5eed3c141dc756e9"
     },
     "2026-08": {
-      "offset": 1677993,
+      "offset": 1978936,
       "length": 1185626,
       "count": 1417,
       "hash": "ce0c96a92f3abdd7"
     },
     "2026-07": {
-      "offset": 2863620,
+      "offset": 3164563,
       "length": 808246,
       "count": 973,
       "hash": "0634efdccc81cd37"
     },
     "2026-06": {
-      "offset": 3671867,
+      "offset": 3972810,
       "length": 615687,
       "count": 761,
       "hash": "bdb188446e852921"
     },
     "2026-05": {
-      "offset": 4287555,
+      "offset": 4588498,
       "length": 621,
       "count": 1,
       "hash": "c6bace0112189964"
     },
     "2026-04": {
-      "offset": 4288177,
+      "offset": 4589120,
       "length": 575,
       "count": 1,
       "hash": "57460a0c496359a3"
     },
     "2026-03": {
-      "offset": 4288753,
+      "offset": 4589696,
       "length": 1142,
       "count": 1,
       "hash": "44849b2cca7f8a21"
     },
     "2026-02": {
-      "offset": 4289896,
+      "offset": 4590839,
       "length": 515,
       "count": 1,
       "hash": "7c200305b94f1945"
     },
     "2025-12": {
-      "offset": 4290412,
+      "offset": 4591355,
       "length": 1240,
       "count": 1,
       "hash": "b14ffacb5a7b1268"
     },
     "2022-08": {
-      "offset": 4291653,
+      "offset": 4592596,
       "length": 1182,
       "count": 1,
       "hash": "fc3643be321d7d48"

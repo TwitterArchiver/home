@@ -2,9 +2,9 @@
   "repo": "yv_amerain",
   "account": "yv_amerain",
   "source": "https://twitterarchiver.github.io/yv_amerain/accounts/yv_amerain/wayback_snapshots/index.json",
-  "etag": "\"6ab57170-1803de\"",
-  "bytes": 1573854,
-  "generated": "2026-09-27T11:44:31Z",
+  "etag": "\"6b21ba36-1804e5\"",
+  "bytes": 1574117,
+  "generated": "2026-12-20T11:52:58Z",
   "range": true,
   "total": 1718,
   "months": {
@@ -22,42 +22,42 @@
     },
     "2026-06": {
       "offset": 10231,
-      "length": 155299,
+      "length": 155562,
       "count": 163,
-      "hash": "9df1b167815646b2"
+      "hash": "12c60c73108ce8d0"
     },
     "2026-05": {
-      "offset": 165531,
+      "offset": 165794,
       "length": 311408,
       "count": 330,
       "hash": "c339008c96d71e0b"
     },
     "2026-04": {
-      "offset": 476940,
+      "offset": 477203,
       "length": 211963,
       "count": 247,
       "hash": "a32592ee5e1d6deb"
     },
     "2026-03": {
-      "offset": 688904,
+      "offset": 689167,
       "length": 556470,
       "count": 638,
       "hash": "840cce68d36ed022"
     },
     "2026-02": {
-      "offset": 1245375,
+      "offset": 1245638,
       "length": 327425,
       "count": 326,
       "hash": "5624b6342965e0a1"
     },
     "2025-11": {
-      "offset": 1572801,
+      "offset": 1573064,
       "length": 544,
       "count": 1,
       "hash": "d0934dcd9404c27b"
     },
     "2024-12": {
-      "offset": 1573346,
+      "offset": 1573609,
       "length": 507,
       "count": 1,
       "hash": "c31612a3b2e7cb77"

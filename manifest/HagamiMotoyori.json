@@ -2,44 +2,44 @@
   "repo": "HagamiMotoyori",
   "account": "HagamiMotoyori",
   "source": "https://twitterarchiver.github.io/HagamiMotoyori/accounts/HagamiMotoyori/wayback_snapshots/index.json",
-  "etag": "\"6a9f0728-bf653\"",
-  "bytes": 783955,
-  "generated": "2026-09-13T11:19:52Z",
+  "etag": "\"6b2636d0-bf751\"",
+  "bytes": 784209,
+  "generated": "2026-12-20T11:48:29Z",
   "range": true,
   "total": 914,
   "months": {
     "2026-08": {
       "offset": 1,
-      "length": 90682,
+      "length": 90936,
       "count": 101,
-      "hash": "8b6ff09c10cc6f7e"
+      "hash": "23584a6104defd02"
     },
     "2026-07": {
-      "offset": 90684,
+      "offset": 90938,
       "length": 293563,
       "count": 334,
       "hash": "ce851f31cd7ffae0"
     },
     "2026-06": {
-      "offset": 384248,
+      "offset": 384502,
       "length": 140223,
       "count": 167,
       "hash": "46851cc617cf0292"
     },
     "2026-05": {
-      "offset": 524472,
+      "offset": 524726,
       "length": 170097,
       "count": 198,
       "hash": "41c49b41106438ba"
     },
     "2026-04": {
-      "offset": 694570,
+      "offset": 694824,
       "length": 88938,
       "count": 113,
       "hash": "719397c43f843fa0"
     },
     "2025-12": {
-      "offset": 783509,
+      "offset": 783763,
       "length": 445,
       "count": 1,
       "hash": "4f046ebb8a882229"

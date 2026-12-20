@@ -2,9 +2,9 @@
   "repo": "3LifeStrongWine",
   "account": "3LifeStrongWine",
   "source": "https://twitterarchiver.github.io/3LifeStrongWine/accounts/3LifeStrongWine/wayback_snapshots/index.json",
-  "etag": "\"6b0da0b7-c75c88\"",
-  "bytes": 13065352,
-  "generated": "2026-12-06T15:23:40Z",
+  "etag": "\"6b224805-c764c0\"",
+  "bytes": 13067456,
+  "generated": "2026-12-20T11:47:38Z",
   "range": true,
   "total": 16755,
   "months": {
@@ -94,78 +94,78 @@
     },
     "2025-08": {
       "offset": 3123929,
-      "length": 196378,
+      "length": 196588,
       "count": 255,
-      "hash": "6c86f902bf21091c"
+      "hash": "a54adab6798567ae"
     },
     "2025-07": {
-      "offset": 3320308,
-      "length": 272764,
+      "offset": 3320518,
+      "length": 273142,
       "count": 368,
-      "hash": "672f057527771414"
+      "hash": "6bb1548f3f62ea3b"
     },
     "2025-06": {
-      "offset": 3593073,
-      "length": 746324,
+      "offset": 3593661,
+      "length": 746664,
       "count": 991,
-      "hash": "d035d0a29bfe0c47"
+      "hash": "6e8ae151de9e2db0"
     },
     "2025-05": {
-      "offset": 4339398,
-      "length": 569841,
+      "offset": 4340326,
+      "length": 570009,
       "count": 753,
-      "hash": "5eba7479cee27965"
+      "hash": "aa535e5f17134ea7"
     },
     "2025-04": {
-      "offset": 4909240,
-      "length": 1254332,
+      "offset": 4910336,
+      "length": 1254878,
       "count": 1663,
-      "hash": "b32d14f473b8d32b"
+      "hash": "6e4e9d6c23c87eb1"
     },
     "2025-03": {
-      "offset": 6163573,
-      "length": 1248650,
+      "offset": 6165215,
+      "length": 1249070,
       "count": 1631,
-      "hash": "3aa45b5338a362a5"
+      "hash": "d4ffd5d0c246e774"
     },
     "2025-02": {
-      "offset": 7412224,
+      "offset": 7414286,
       "length": 1686680,
       "count": 2130,
       "hash": "82b77a6990e78aae"
     },
     "2025-01": {
-      "offset": 9098905,
+      "offset": 9100967,
       "length": 2523916,
       "count": 3218,
       "hash": "e15fe5d2091be77a"
     },
     "2024-12": {
-      "offset": 11622822,
-      "length": 1438718,
+      "offset": 11624884,
+      "length": 1438760,
       "count": 1874,
-      "hash": "ecbd5a20532c3db1"
+      "hash": "5bd708e42f0f2ddd"
     },
     "2024-11": {
-      "offset": 13061541,
+      "offset": 13063645,
       "length": 1776,
       "count": 3,
       "hash": "5fd347474c65e819"
     },
     "2024-10": {
-      "offset": 13063318,
+      "offset": 13065422,
       "length": 455,
       "count": 1,
       "hash": "6bfdb45a3964310b"
     },
     "2024-09": {
-      "offset": 13063774,
+      "offset": 13065878,
       "length": 605,
       "count": 1,
       "hash": "a8db8bf7599a2c80"
     },
     "2024-03": {
-      "offset": 13064380,
+      "offset": 13066484,
       "length": 971,
       "count": 1,
       "hash": "5f07adf74768eee2"

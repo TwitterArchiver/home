@@ -2,9 +2,9 @@
   "repo": "y2kstarrychan",
   "account": "y2kstarrychan",
   "source": "https://twitterarchiver.github.io/y2kstarrychan/accounts/y2kstarrychan/wayback_snapshots/index.json",
-  "etag": "\"6ad085c9-21d8b9\"",
-  "bytes": 2218169,
-  "generated": "2026-10-18T10:40:18Z",
+  "etag": "\"6b202db1-21d8e4\"",
+  "bytes": 2218212,
+  "generated": "2026-12-20T11:52:46Z",
   "range": true,
   "total": 2500,
   "months": {
@@ -94,18 +94,18 @@
     },
     "2025-08": {
       "offset": 1101425,
-      "length": 482479,
+      "length": 482522,
       "count": 498,
-      "hash": "5068b9ca1eadac32"
+      "hash": "87332ff51ec22138"
     },
     "2025-07": {
-      "offset": 1583905,
+      "offset": 1583948,
       "length": 632659,
       "count": 652,
       "hash": "74bbf8178069d674"
     },
     "2025-06": {
-      "offset": 2216565,
+      "offset": 2216608,
       "length": 1603,
       "count": 3,
       "hash": "1261034597860ebb"

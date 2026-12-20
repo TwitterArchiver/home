@@ -2,44 +2,50 @@
   "repo": "xingstaro",
   "account": "xingstaro",
   "source": "https://twitterarchiver.github.io/xingstaro/accounts/xingstaro/wayback_snapshots/index.json",
-  "etag": "\"6a986170-197874\"",
-  "bytes": 1669236,
-  "generated": "2026-09-06T10:34:47Z",
+  "etag": "\"6b1f791b-19885f\"",
+  "bytes": 1673311,
+  "generated": "2026-12-20T11:52:43Z",
   "range": true,
-  "total": 2081,
+  "total": 2085,
   "months": {
-    "2026-08": {
+    "2026-11": {
       "offset": 1,
+      "length": 4074,
+      "count": 4,
+      "hash": "67a0abe7de3bd754"
+    },
+    "2026-08": {
+      "offset": 4076,
       "length": 188305,
       "count": 233,
       "hash": "512a998c827bc627"
     },
     "2026-07": {
-      "offset": 188307,
+      "offset": 192382,
       "length": 280855,
       "count": 340,
       "hash": "f2af83683d681f91"
     },
     "2026-06": {
-      "offset": 469163,
+      "offset": 473238,
       "length": 164557,
       "count": 208,
       "hash": "04f5083f007e1b9a"
     },
     "2026-05": {
-      "offset": 633721,
+      "offset": 637796,
       "length": 1033689,
       "count": 1298,
       "hash": "f4de2009b2cb1671"
     },
     "2026-04": {
-      "offset": 1667411,
+      "offset": 1671486,
       "length": 1290,
       "count": 1,
       "hash": "d9cf516bc20c82fe"
     },
     "2025-10": {
-      "offset": 1668702,
+      "offset": 1672777,
       "length": 533,
       "count": 1,
       "hash": "fa56dc69653154ba"

@@ -2,62 +2,68 @@
   "repo": "17nuun",
   "account": "17nuun",
   "source": "https://twitterarchiver.github.io/17nuun/accounts/17nuun/wayback_snapshots/index.json",
-  "etag": "\"6b0d93b0-35e6db\"",
-  "bytes": 3532507,
-  "generated": "2026-12-06T15:23:36Z",
+  "etag": "\"6b223822-367716\"",
+  "bytes": 3569430,
+  "generated": "2026-12-20T11:47:31Z",
   "range": true,
-  "total": 4121,
+  "total": 4167,
   "months": {
-    "2026-11": {
+    "2026-12": {
       "offset": 1,
-      "length": 154855,
-      "count": 197,
-      "hash": "19f4092379307f9c"
+      "length": 29025,
+      "count": 36,
+      "hash": "55f226add25aa4e3"
+    },
+    "2026-11": {
+      "offset": 29027,
+      "length": 162752,
+      "count": 207,
+      "hash": "b66335f07633f40d"
     },
     "2026-10": {
-      "offset": 154857,
+      "offset": 191780,
       "length": 622304,
       "count": 769,
       "hash": "f01858ae118ce1a3"
     },
     "2026-09": {
-      "offset": 777162,
+      "offset": 814085,
       "length": 131543,
       "count": 149,
       "hash": "62be000394c5e8cf"
     },
     "2026-08": {
-      "offset": 908706,
+      "offset": 945629,
       "length": 472474,
       "count": 533,
       "hash": "7f65f1298ae95178"
     },
     "2026-07": {
-      "offset": 1381181,
+      "offset": 1418104,
       "length": 690853,
       "count": 786,
       "hash": "7e547917eda0fcd0"
     },
     "2026-06": {
-      "offset": 2072035,
+      "offset": 2108958,
       "length": 1456206,
       "count": 1682,
       "hash": "37284928256d23b8"
     },
     "2026-04": {
-      "offset": 3528242,
+      "offset": 3565165,
       "length": 3096,
       "count": 3,
       "hash": "13272f9a25ae54e2"
     },
     "2026-03": {
-      "offset": 3531339,
+      "offset": 3568262,
       "length": 688,
       "count": 1,
       "hash": "75fea4a8429d97d1"
     },
     "2023-01": {
-      "offset": 3532028,
+      "offset": 3568951,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"

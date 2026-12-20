@@ -2,56 +2,68 @@
   "repo": "yun_y1ho86",
   "account": "yun_y1ho86",
   "source": "https://twitterarchiver.github.io/yun_y1ho86/accounts/yun_y1ho86/wayback_snapshots/index.json",
-  "etag": "\"6ad1cdb2-772fa\"",
-  "bytes": 488186,
-  "generated": "2026-10-18T10:40:26Z",
+  "etag": "\"6b212349-7e60e\"",
+  "bytes": 517646,
+  "generated": "2026-12-20T11:52:57Z",
   "range": true,
-  "total": 574,
+  "total": 612,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 1844,
+      "length": 1452,
       "count": 2,
-      "hash": "e8e77a6233a01434"
+      "hash": "3e6bd2a07f3fd53d"
+    },
+    "2026-11": {
+      "offset": 1454,
+      "length": 12997,
+      "count": 16,
+      "hash": "2142cb3b005c402a"
+    },
+    "2026-10": {
+      "offset": 14452,
+      "length": 16853,
+      "count": 22,
+      "hash": "c15314290602bd3d"
     },
     "2026-09": {
-      "offset": 1846,
+      "offset": 31306,
       "length": 40201,
       "count": 45,
       "hash": "38d9544f248c9832"
     },
     "2026-08": {
-      "offset": 42048,
+      "offset": 71508,
       "length": 5039,
       "count": 7,
       "hash": "c1cde8d2a34316a6"
     },
     "2026-07": {
-      "offset": 47088,
+      "offset": 76548,
       "length": 26282,
       "count": 29,
       "hash": "283b4b282f086444"
     },
     "2026-06": {
-      "offset": 73371,
+      "offset": 102831,
       "length": 7051,
       "count": 7,
       "hash": "8e5070da28a93231"
     },
     "2026-05": {
-      "offset": 80423,
+      "offset": 109883,
       "length": 361764,
       "count": 432,
       "hash": "040c1ef615d3bb5f"
     },
     "2026-04": {
-      "offset": 442188,
+      "offset": 471648,
       "length": 44910,
       "count": 51,
       "hash": "75bf3194d25be474"
     },
     "2026-02": {
-      "offset": 487099,
+      "offset": 516559,
       "length": 1086,
       "count": 1,
       "hash": "a0498bb5cceb6053"

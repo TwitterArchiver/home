@@ -2,9 +2,9 @@
   "repo": "KBDYD555",
   "account": "KBDYD555",
   "source": "https://twitterarchiver.github.io/KBDYD555/accounts/KBDYD555/wayback_snapshots/index.json",
-  "etag": "\"6ad7ba9d-4d89f0\"",
-  "bytes": 5081584,
-  "generated": "2026-10-25T10:58:18Z",
+  "etag": "\"6b26cfa8-4d8a1b\"",
+  "bytes": 5081627,
+  "generated": "2026-12-20T11:48:37Z",
   "range": true,
   "total": 5928,
   "months": {
@@ -112,30 +112,30 @@
     },
     "2025-03": {
       "offset": 4840160,
-      "length": 192382,
+      "length": 192425,
       "count": 228,
-      "hash": "780cd67cd95a820d"
+      "hash": "6c829df180875c68"
     },
     "2025-02": {
-      "offset": 5032543,
+      "offset": 5032586,
       "length": 38013,
       "count": 47,
       "hash": "429bc34372170761"
     },
     "2024-12": {
-      "offset": 5070557,
+      "offset": 5070600,
       "length": 528,
       "count": 1,
       "hash": "cfa10c95f1161f36"
     },
     "2024-08": {
-      "offset": 5071086,
+      "offset": 5071129,
       "length": 9776,
       "count": 10,
       "hash": "0f4739c12339953c"
     },
     "2024-06": {
-      "offset": 5080863,
+      "offset": 5080906,
       "length": 720,
       "count": 1,
       "hash": "b779854353f4f5d0"

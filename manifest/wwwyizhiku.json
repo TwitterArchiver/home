@@ -2,41 +2,77 @@
   "repo": "wwwyizhiku",
   "account": "wwwyizhiku",
   "source": "https://twitterarchiver.github.io/wwwyizhiku/accounts/wwwyizhiku/wayback_snapshots/index.json",
-  "etag": "\"6acfcb05-ef527\"",
-  "bytes": 980263,
-  "generated": "2026-10-18T10:40:05Z",
+  "etag": "\"6b1f6de3-22373b\"",
+  "bytes": 2242363,
+  "generated": "2026-12-20T11:52:36Z",
   "range": true,
-  "total": 1134,
+  "total": 2695,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 66356,
-      "count": 78,
-      "hash": "5427e12eda3699b7"
+      "length": 121354,
+      "count": 136,
+      "hash": "b0947cdd4c524b44"
+    },
+    "2026-11": {
+      "offset": 121356,
+      "length": 682154,
+      "count": 844,
+      "hash": "49bbc0f71b411b14"
+    },
+    "2026-10": {
+      "offset": 803511,
+      "length": 519082,
+      "count": 652,
+      "hash": "d5716d8a29938565"
     },
     "2026-09": {
-      "offset": 66358,
-      "length": 166542,
-      "count": 191,
-      "hash": "d04dce35c02d7322"
+      "offset": 1322594,
+      "length": 167264,
+      "count": 192,
+      "hash": "91e31565ba976dd8"
     },
     "2026-08": {
-      "offset": 232901,
-      "length": 230468,
-      "count": 251,
-      "hash": "09d44854d896fbc5"
+      "offset": 1489859,
+      "length": 231745,
+      "count": 252,
+      "hash": "98cd89a04332269d"
     },
     "2026-07": {
-      "offset": 463370,
-      "length": 514750,
+      "offset": 1721605,
+      "length": 515013,
       "count": 612,
-      "hash": "ff0f8ea1a5be2aa8"
+      "hash": "7ef0297be390fa60"
     },
     "2026-06": {
-      "offset": 978121,
+      "offset": 2236619,
       "length": 2141,
       "count": 2,
       "hash": "559ea423d4d6fbfc"
+    },
+    "2026-04": {
+      "offset": 2238761,
+      "length": 1138,
+      "count": 1,
+      "hash": "3c86d0b46da60ff2"
+    },
+    "2026-03": {
+      "offset": 2239900,
+      "length": 1468,
+      "count": 2,
+      "hash": "e0d3332e3a992e2d"
+    },
+    "2025-12": {
+      "offset": 2241369,
+      "length": 471,
+      "count": 1,
+      "hash": "d1e3a62ddb0763c5"
+    },
+    "2025-04": {
+      "offset": 2241841,
+      "length": 521,
+      "count": 1,
+      "hash": "4a6c8e9bc077185c"
     }
   }
 }

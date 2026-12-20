@@ -2,11 +2,11 @@
   "repo": "xiaoyuzhiyao",
   "account": "xiaoyuzhiyao",
   "source": "https://twitterarchiver.github.io/xiaoyuzhiyao/accounts/xiaoyuzhiyao/wayback_snapshots/index.json",
-  "etag": "\"6aec05a4-947a7\"",
-  "bytes": 608167,
-  "generated": "2026-11-08T13:00:17Z",
+  "etag": "\"6b1f78c0-963e3\"",
+  "bytes": 615395,
+  "generated": "2026-12-20T11:52:40Z",
   "range": true,
-  "total": 734,
+  "total": 743,
   "months": {
     "2026-10": {
       "offset": 1,
@@ -112,24 +112,24 @@
     },
     "2025-05": {
       "offset": 429362,
-      "length": 85704,
-      "count": 111,
-      "hash": "e00795ad84a7822c"
+      "length": 89300,
+      "count": 116,
+      "hash": "8314d3976e5664e4"
     },
     "2025-04": {
-      "offset": 515067,
-      "length": 67959,
-      "count": 85,
-      "hash": "6a835636b319809a"
+      "offset": 518663,
+      "length": 69908,
+      "count": 87,
+      "hash": "a5b1ac76d484742f"
     },
     "2025-03": {
-      "offset": 583027,
-      "length": 24461,
-      "count": 21,
-      "hash": "ab3d8df9d218ff4d"
+      "offset": 588572,
+      "length": 26144,
+      "count": 23,
+      "hash": "bd9e69f3c8e6db93"
     },
     "2024-04": {
-      "offset": 607489,
+      "offset": 614717,
       "length": 677,
       "count": 1,
       "hash": "29fd282e010feeb4"

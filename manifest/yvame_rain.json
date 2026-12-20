@@ -2,44 +2,56 @@
   "repo": "yvame_rain",
   "account": "yvame_rain",
   "source": "https://twitterarchiver.github.io/yvame_rain/accounts/yvame_rain/wayback_snapshots/index.json",
-  "etag": "\"6ad1cdb9-d9c8e\"",
-  "bytes": 892046,
-  "generated": "2026-10-18T10:40:28Z",
+  "etag": "\"6b21b3ed-140b7c\"",
+  "bytes": 1313660,
+  "generated": "2026-12-20T11:52:58Z",
   "range": true,
-  "total": 1055,
+  "total": 1516,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 85376,
-      "count": 102,
-      "hash": "2360d8602183d088"
+      "length": 183593,
+      "count": 197,
+      "hash": "335d76f33a7f7541"
+    },
+    "2026-11": {
+      "offset": 183595,
+      "length": 139805,
+      "count": 150,
+      "hash": "20aeccf9a51f10a3"
+    },
+    "2026-10": {
+      "offset": 323401,
+      "length": 183590,
+      "count": 216,
+      "hash": "af35b38845e2f43d"
     },
     "2026-09": {
-      "offset": 85378,
+      "offset": 506992,
       "length": 248458,
       "count": 288,
       "hash": "980b021695ac4b42"
     },
     "2026-08": {
-      "offset": 333837,
+      "offset": 755451,
       "length": 185047,
       "count": 222,
       "hash": "3587ee39f35dd8e1"
     },
     "2026-07": {
-      "offset": 518885,
+      "offset": 940499,
       "length": 185358,
       "count": 220,
       "hash": "f8bff8848b91204b"
     },
     "2026-06": {
-      "offset": 704244,
+      "offset": 1125858,
       "length": 187043,
       "count": 222,
       "hash": "11e78fa58bba3a52"
     },
     "2026-04": {
-      "offset": 891288,
+      "offset": 1312902,
       "length": 757,
       "count": 1,
       "hash": "7cfc4867a5f53ee1"

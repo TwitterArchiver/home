@@ -2,80 +2,92 @@
   "repo": "GrievousPotato1",
   "account": "GrievousPotato1",
   "source": "https://twitterarchiver.github.io/GrievousPotato1/accounts/GrievousPotato1/wayback_snapshots/index.json",
-  "etag": "\"6ad71b93-353f6c\"",
-  "bytes": 3489644,
-  "generated": "2026-10-25T10:58:09Z",
+  "etag": "\"6b258674-36a52e\"",
+  "bytes": 3581230,
+  "generated": "2026-12-20T11:48:27Z",
   "range": true,
-  "total": 3662,
+  "total": 3756,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 176262,
-      "count": 183,
-      "hash": "2a0021536b606b9b"
+      "length": 75153,
+      "count": 76,
+      "hash": "aae24d57210d00a4"
+    },
+    "2026-11": {
+      "offset": 75155,
+      "length": 8874,
+      "count": 10,
+      "hash": "2e9bd9e434f38e8e"
+    },
+    "2026-10": {
+      "offset": 84030,
+      "length": 182218,
+      "count": 190,
+      "hash": "cbdcb7642dc3cdca"
     },
     "2026-09": {
-      "offset": 176264,
-      "length": 742343,
+      "offset": 266249,
+      "length": 742538,
       "count": 781,
-      "hash": "bfb5c715261da4e1"
+      "hash": "9b95bbd1579b6dd8"
     },
     "2026-08": {
-      "offset": 918608,
+      "offset": 1008788,
       "length": 728403,
       "count": 749,
       "hash": "090d290eb8166783"
     },
     "2026-07": {
-      "offset": 1647012,
-      "length": 937468,
+      "offset": 1737192,
+      "length": 937731,
       "count": 1006,
-      "hash": "38f300b4580e4ab4"
+      "hash": "529fb586c96108ac"
     },
     "2026-06": {
-      "offset": 2584481,
+      "offset": 2674924,
       "length": 789500,
       "count": 820,
       "hash": "648062e2454fc1b6"
     },
     "2026-05": {
-      "offset": 3373982,
-      "length": 107488,
-      "count": 114,
-      "hash": "2e002636fbb97de1"
+      "offset": 3464425,
+      "length": 108631,
+      "count": 115,
+      "hash": "d8d71669d4112e12"
     },
     "2026-04": {
-      "offset": 3481471,
+      "offset": 3573057,
       "length": 2712,
       "count": 3,
       "hash": "0e10ac275d9fc80c"
     },
     "2025-12": {
-      "offset": 3484184,
+      "offset": 3575770,
       "length": 1299,
       "count": 1,
       "hash": "122adfef39b369f8"
     },
     "2025-06": {
-      "offset": 3485484,
+      "offset": 3577070,
       "length": 1796,
       "count": 2,
       "hash": "935aa3b4ae5123a2"
     },
     "2025-02": {
-      "offset": 3487281,
+      "offset": 3578867,
       "length": 1332,
       "count": 1,
       "hash": "fc69c5f3f40e1986"
     },
     "2024-12": {
-      "offset": 3488614,
+      "offset": 3580200,
       "length": 452,
       "count": 1,
       "hash": "281b8ce12a335ecd"
     },
     "2023-10": {
-      "offset": 3489067,
+      "offset": 3580653,
       "length": 576,
       "count": 1,
       "hash": "22f646ee3565c967"

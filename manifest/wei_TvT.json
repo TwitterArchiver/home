@@ -2,38 +2,50 @@
   "repo": "wei_TvT",
   "account": "wei_TvT",
   "source": "https://twitterarchiver.github.io/wei_TvT/accounts/wei_TvT/wayback_snapshots/index.json",
-  "etag": "\"6acf307d-1e45f\"",
-  "bytes": 123999,
-  "generated": "2026-10-18T10:39:56Z",
+  "etag": "\"6b1f6959-71346\"",
+  "bytes": 463686,
+  "generated": "2026-12-20T11:52:28Z",
   "range": true,
-  "total": 148,
+  "total": 565,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 23103,
-      "count": 28,
-      "hash": "95b45e804e6c441b"
+      "length": 135842,
+      "count": 166,
+      "hash": "a0983c0825e6fb8a"
+    },
+    "2026-11": {
+      "offset": 135844,
+      "length": 142610,
+      "count": 174,
+      "hash": "c78e3c0a1ab8b298"
+    },
+    "2026-10": {
+      "offset": 278455,
+      "length": 84336,
+      "count": 105,
+      "hash": "2761cdecbdfc83d1"
     },
     "2026-09": {
-      "offset": 23105,
+      "offset": 362792,
       "length": 13480,
       "count": 14,
       "hash": "4c3575fc2293dc95"
     },
     "2026-08": {
-      "offset": 36586,
+      "offset": 376273,
       "length": 19546,
       "count": 23,
       "hash": "25362db3d899b7d7"
     },
     "2026-07": {
-      "offset": 56133,
+      "offset": 395820,
       "length": 49638,
       "count": 59,
       "hash": "95470b66cdfcb80a"
     },
     "2026-06": {
-      "offset": 105772,
+      "offset": 445459,
       "length": 18226,
       "count": 24,
       "hash": "0f8c2dfabcb7ccd9"

@@ -2,56 +2,56 @@
   "repo": "Haokuno_0",
   "account": "Haokuno_0",
   "source": "https://twitterarchiver.github.io/Haokuno_0/accounts/Haokuno_0/wayback_snapshots/index.json",
-  "etag": "\"6ad71f79-2c50d6\"",
-  "bytes": 2904278,
-  "generated": "2026-10-25T10:58:14Z",
+  "etag": "\"6b263ec9-2c5101\"",
+  "bytes": 2904321,
+  "generated": "2026-12-20T11:48:33Z",
   "range": true,
   "total": 3840,
   "months": {
     "2026-08": {
       "offset": 1,
-      "length": 314782,
+      "length": 314825,
       "count": 411,
-      "hash": "b6ea8e9aae814d7c"
+      "hash": "cb0386e2c11809d2"
     },
     "2026-07": {
-      "offset": 314784,
+      "offset": 314827,
       "length": 566256,
       "count": 756,
       "hash": "01d05a9b41fe6e23"
     },
     "2026-06": {
-      "offset": 881041,
+      "offset": 881084,
       "length": 760701,
       "count": 995,
       "hash": "74675c6cc79e1b5f"
     },
     "2026-05": {
-      "offset": 1641743,
+      "offset": 1641786,
       "length": 168477,
       "count": 224,
       "hash": "05fd52abb7fb0557"
     },
     "2026-04": {
-      "offset": 1810221,
+      "offset": 1810264,
       "length": 276588,
       "count": 373,
       "hash": "4a482a2b77fcf992"
     },
     "2026-03": {
-      "offset": 2086810,
+      "offset": 2086853,
       "length": 772964,
       "count": 1026,
       "hash": "0dd28f26347e446c"
     },
     "2026-02": {
-      "offset": 2859775,
+      "offset": 2859818,
       "length": 43497,
       "count": 54,
       "hash": "43374a1395cbe59d"
     },
     "2025-04": {
-      "offset": 2903273,
+      "offset": 2903316,
       "length": 1004,
       "count": 1,
       "hash": "edc8c76a87f686a6"

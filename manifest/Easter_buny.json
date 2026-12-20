@@ -2,9 +2,9 @@
   "repo": "Easter_buny",
   "account": "Easter_buny",
   "source": "https://twitterarchiver.github.io/Easter_buny/accounts/Easter_buny/wayback_snapshots/index.json",
-  "etag": "\"6ad675e1-225a0b\"",
-  "bytes": 2251275,
-  "generated": "2026-10-25T10:58:03Z",
+  "etag": "\"6b24ee1c-225a4c\"",
+  "bytes": 2251340,
+  "generated": "2026-12-20T11:48:20Z",
   "range": true,
   "total": 2733,
   "months": {
@@ -28,30 +28,30 @@
     },
     "2026-07": {
       "offset": 1517920,
-      "length": 665777,
+      "length": 665842,
       "count": 820,
-      "hash": "bf357a8af607ec03"
+      "hash": "16db96757a2ae1c8"
     },
     "2026-06": {
-      "offset": 2183698,
+      "offset": 2183763,
       "length": 64075,
       "count": 83,
       "hash": "8cb4e587b43d834d"
     },
     "2024-08": {
-      "offset": 2247774,
+      "offset": 2247839,
       "length": 1805,
       "count": 2,
       "hash": "b1da8eff037c6e48"
     },
     "2024-07": {
-      "offset": 2249580,
+      "offset": 2249645,
       "length": 488,
       "count": 1,
       "hash": "abb00b7cb46442bf"
     },
     "2022-06": {
-      "offset": 2250069,
+      "offset": 2250134,
       "length": 1205,
       "count": 1,
       "hash": "40adef7ba64d6880"

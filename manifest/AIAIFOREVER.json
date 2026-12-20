@@ -2,11 +2,11 @@
   "repo": "AIAIFOREVER",
   "account": "AIAIFOREVER",
   "source": "https://twitterarchiver.github.io/AIAIFOREVER/accounts/AIAIFOREVER/wayback_snapshots/index.json",
-  "etag": "\"6b0d9773-1aa566\"",
-  "bytes": 1746278,
-  "generated": "2026-12-06T15:23:42Z",
+  "etag": "\"6b229370-1d408e\"",
+  "bytes": 1917070,
+  "generated": "2026-12-20T11:47:40Z",
   "range": true,
-  "total": 1904,
+  "total": 2043,
   "months": {
     "unknown": {
       "offset": 1,
@@ -14,44 +14,56 @@
       "count": 6,
       "hash": "e8e420817d9d1b21"
     },
-    "2026-11": {
+    "2026-12": {
       "offset": 6093,
-      "length": 403257,
-      "count": 411,
-      "hash": "f600e5550a4800d6"
+      "length": 116753,
+      "count": 119,
+      "hash": "3f604a2de3761774"
+    },
+    "2026-11": {
+      "offset": 122847,
+      "length": 431297,
+      "count": 429,
+      "hash": "e8158a7e61bbb2c2"
     },
     "2026-10": {
-      "offset": 409351,
-      "length": 443835,
+      "offset": 554145,
+      "length": 457791,
       "count": 494,
-      "hash": "0d21ec723a180f3c"
+      "hash": "acc4f819cac4e724"
     },
     "2026-09": {
-      "offset": 853187,
-      "length": 498418,
-      "count": 553,
-      "hash": "0d3b65105fdfeae0"
+      "offset": 1011937,
+      "length": 510008,
+      "count": 554,
+      "hash": "39a8d2cc0ac00b7c"
     },
     "2026-08": {
-      "offset": 1351606,
+      "offset": 1521946,
       "length": 391752,
       "count": 436,
       "hash": "2be679459db2eb50"
     },
     "2026-07": {
-      "offset": 1743359,
+      "offset": 1913699,
       "length": 1403,
       "count": 2,
       "hash": "a15b3759d097eabd"
     },
     "2026-06": {
-      "offset": 1744763,
+      "offset": 1915103,
       "length": 509,
       "count": 1,
       "hash": "23584e5133e59cc7"
     },
+    "2023-09": {
+      "offset": 1915613,
+      "length": 451,
+      "count": 1,
+      "hash": "330b9010abb60ecf"
+    },
     "2017-10": {
-      "offset": 1745273,
+      "offset": 1916065,
       "length": 1004,
       "count": 1,
       "hash": "6e942e8f85cfbc4e"

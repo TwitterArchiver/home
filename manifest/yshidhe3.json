@@ -2,56 +2,56 @@
   "repo": "yshidhe3",
   "account": "yshidhe3",
   "source": "https://twitterarchiver.github.io/yshidhe3/accounts/yshidhe3/wayback_snapshots/index.json",
-  "etag": "\"6ad11a2b-29b34d\"",
-  "bytes": 2732877,
-  "generated": "2026-10-18T10:40:27Z",
+  "etag": "\"6b21236d-2bee66\"",
+  "bytes": 2879078,
+  "generated": "2026-12-20T11:52:57Z",
   "range": true,
-  "total": 3530,
+  "total": 3729,
   "months": {
     "2026-10": {
       "offset": 1,
-      "length": 215260,
-      "count": 292,
-      "hash": "6e9f523d03627286"
+      "length": 359150,
+      "count": 489,
+      "hash": "39221bbaeeb6c989"
     },
     "2026-09": {
-      "offset": 215262,
-      "length": 833725,
-      "count": 1076,
-      "hash": "d75b562b86c4f411"
+      "offset": 359152,
+      "length": 834836,
+      "count": 1077,
+      "hash": "e06cb3936e9d90f2"
     },
     "2026-08": {
-      "offset": 1048988,
+      "offset": 1193989,
       "length": 937266,
       "count": 1201,
       "hash": "664ab191cde4b45c"
     },
     "2026-07": {
-      "offset": 1986255,
-      "length": 536989,
-      "count": 688,
-      "hash": "7326353194284192"
+      "offset": 2131256,
+      "length": 538189,
+      "count": 689,
+      "hash": "adcf1e614355d217"
     },
     "2026-06": {
-      "offset": 2523245,
+      "offset": 2669446,
       "length": 206072,
       "count": 269,
       "hash": "8df3aac5f88d0f9d"
     },
     "2026-05": {
-      "offset": 2729318,
+      "offset": 2875519,
       "length": 1135,
       "count": 1,
       "hash": "62ff358cc68d0788"
     },
     "2026-04": {
-      "offset": 2730454,
+      "offset": 2876655,
       "length": 1302,
       "count": 2,
       "hash": "d9e3cc7db4e4030b"
     },
     "2026-03": {
-      "offset": 2731757,
+      "offset": 2877958,
       "length": 1119,
       "count": 1,
       "hash": "f4e1f65e750caecc"

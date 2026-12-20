@@ -2,62 +2,74 @@
   "repo": "yangion73",
   "account": "yangion73",
   "source": "https://twitterarchiver.github.io/yangion73/accounts/yangion73/wayback_snapshots/index.json",
-  "etag": "\"6ad116d7-ac666\"",
-  "bytes": 706150,
-  "generated": "2026-10-18T10:40:18Z",
+  "etag": "\"6b2026fd-cda67\"",
+  "bytes": 842343,
+  "generated": "2026-12-20T11:52:46Z",
   "range": true,
-  "total": 779,
+  "total": 935,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 7996,
-      "count": 10,
-      "hash": "974f8bdba9f78ca6"
+      "length": 42938,
+      "count": 48,
+      "hash": "ab883c61c2bb5387"
+    },
+    "2026-11": {
+      "offset": 42940,
+      "length": 45870,
+      "count": 55,
+      "hash": "802e889c576ac1aa"
+    },
+    "2026-10": {
+      "offset": 88811,
+      "length": 55379,
+      "count": 63,
+      "hash": "ae668ecf2c2afcad"
     },
     "2026-09": {
-      "offset": 7998,
+      "offset": 144191,
       "length": 66019,
       "count": 73,
       "hash": "6de208e6bc2ed87e"
     },
     "2026-08": {
-      "offset": 74018,
+      "offset": 210211,
       "length": 37512,
       "count": 44,
       "hash": "5db894e5c13d8a86"
     },
     "2026-07": {
-      "offset": 111531,
+      "offset": 247724,
       "length": 250738,
       "count": 264,
       "hash": "4a17a9814f8db148"
     },
     "2026-06": {
-      "offset": 362270,
+      "offset": 498463,
       "length": 340340,
       "count": 384,
       "hash": "41e3fad274c110c3"
     },
     "2026-05": {
-      "offset": 702611,
+      "offset": 838804,
       "length": 1313,
       "count": 1,
       "hash": "4a523f773dfa7a9c"
     },
     "2026-03": {
-      "offset": 703925,
+      "offset": 840118,
       "length": 1268,
       "count": 1,
       "hash": "065923dd07e5c5e6"
     },
     "2025-11": {
-      "offset": 705194,
+      "offset": 841387,
       "length": 476,
       "count": 1,
       "hash": "a1612ec32139b749"
     },
     "2023-01": {
-      "offset": 705671,
+      "offset": 841864,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"

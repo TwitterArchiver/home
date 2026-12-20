@@ -2,9 +2,9 @@
   "repo": "7q468438x8964",
   "account": "7q468438x8964",
   "source": "https://twitterarchiver.github.io/7q468438x8964/accounts/7q468438x8964/wayback_snapshots/index.json",
-  "etag": "\"6b0d9573-89ed4\"",
-  "bytes": 564948,
-  "generated": "2026-12-06T15:23:40Z",
+  "etag": "\"6b22918c-89f15\"",
+  "bytes": 565013,
+  "generated": "2026-12-20T11:47:38Z",
   "range": true,
   "total": 691,
   "months": {
@@ -16,36 +16,36 @@
     },
     "2026-10": {
       "offset": 48535,
-      "length": 54210,
+      "length": 54275,
       "count": 65,
-      "hash": "06df6ba6f86fc6ac"
+      "hash": "3e7313e39077c89d"
     },
     "2026-09": {
-      "offset": 102746,
+      "offset": 102811,
       "length": 74895,
       "count": 88,
       "hash": "d990eb8878a1ce56"
     },
     "2026-08": {
-      "offset": 177642,
+      "offset": 177707,
       "length": 144019,
       "count": 173,
       "hash": "39464b543178d93a"
     },
     "2026-07": {
-      "offset": 321662,
+      "offset": 321727,
       "length": 241401,
       "count": 300,
       "hash": "894bb67b1cec93e3"
     },
     "2026-05": {
-      "offset": 563064,
+      "offset": 563129,
       "length": 1399,
       "count": 2,
       "hash": "f31fd90ace9fe99a"
     },
     "2026-03": {
-      "offset": 564464,
+      "offset": 564529,
       "length": 483,
       "count": 1,
       "hash": "9884b4303f8b8373"

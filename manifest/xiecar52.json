@@ -2,44 +2,50 @@
   "repo": "xiecar52",
   "account": "xiecar52",
   "source": "https://twitterarchiver.github.io/xiecar52/accounts/xiecar52/wayback_snapshots/index.json",
-  "etag": "\"6ad07ec4-915e6\"",
-  "bytes": 595430,
-  "generated": "2026-10-18T10:40:10Z",
+  "etag": "\"6b1f77eb-98500\"",
+  "bytes": 623872,
+  "generated": "2026-12-20T11:52:42Z",
   "range": true,
-  "total": 748,
+  "total": 784,
   "months": {
-    "2026-10": {
+    "2026-11": {
       "offset": 1,
-      "length": 44865,
-      "count": 61,
-      "hash": "cfe309b3ddc61146"
+      "length": 5978,
+      "count": 6,
+      "hash": "681af2b3fa3445e6"
+    },
+    "2026-10": {
+      "offset": 5980,
+      "length": 67328,
+      "count": 91,
+      "hash": "700002d590a192d2"
     },
     "2026-09": {
-      "offset": 44867,
+      "offset": 73309,
       "length": 7708,
       "count": 10,
       "hash": "67005129cf01e474"
     },
     "2026-08": {
-      "offset": 52576,
+      "offset": 81018,
       "length": 114125,
       "count": 141,
       "hash": "1859f47b583098c0"
     },
     "2026-07": {
-      "offset": 166702,
+      "offset": 195144,
       "length": 427799,
       "count": 534,
       "hash": "e83b3b210b56c954"
     },
     "2026-06": {
-      "offset": 594502,
+      "offset": 622944,
       "length": 453,
       "count": 1,
       "hash": "d54314944c64b1da"
     },
     "2025-06": {
-      "offset": 594956,
+      "offset": 623398,
       "length": 473,
       "count": 1,
       "hash": "e9036db9cc033c75"
