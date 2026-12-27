@@ -2,11 +2,11 @@
   "repo": "XiShangguan",
   "account": "XiShangguan",
   "source": "https://twitterarchiver.github.io/XiShangguan/accounts/XiShangguan/wayback_snapshots/index.json",
-  "etag": "\"6b12302f-2cda89\"",
-  "bytes": 2939529,
-  "generated": "2026-12-06T15:25:31Z",
+  "etag": "\"6b2e3099-2d37d9\"",
+  "bytes": 2963417,
+  "generated": "2026-12-27T12:51:12Z",
   "range": true,
-  "total": 3847,
+  "total": 3874,
   "months": {
     "unknown": {
       "offset": 1,
@@ -14,134 +14,140 @@
       "count": 1,
       "hash": "85b7089036a53b20"
     },
-    "2026-11": {
+    "2026-12": {
       "offset": 806,
-      "length": 30099,
+      "length": 23332,
+      "count": 27,
+      "hash": "2bfde1f472399b8a"
+    },
+    "2026-11": {
+      "offset": 24139,
+      "length": 30654,
       "count": 37,
-      "hash": "b5cdeb0ea38ad465"
+      "hash": "ec4bc7ae0871864a"
     },
     "2026-10": {
-      "offset": 30906,
+      "offset": 54794,
       "length": 27883,
       "count": 35,
       "hash": "27a7470a6910001f"
     },
     "2026-09": {
-      "offset": 58790,
+      "offset": 82678,
       "length": 19527,
       "count": 25,
       "hash": "2280dd70707c37d9"
     },
     "2026-08": {
-      "offset": 78318,
+      "offset": 102206,
       "length": 20897,
       "count": 25,
       "hash": "3ec28a5dd7834021"
     },
     "2026-07": {
-      "offset": 99216,
+      "offset": 123104,
       "length": 37552,
       "count": 47,
       "hash": "ddfca9ad11c177c5"
     },
     "2026-06": {
-      "offset": 136769,
+      "offset": 160657,
       "length": 121782,
       "count": 158,
       "hash": "9233ca7b8ea12d10"
     },
     "2026-05": {
-      "offset": 258552,
+      "offset": 282440,
       "length": 574083,
       "count": 736,
       "hash": "4ba8faf256b0e4f2"
     },
     "2026-04": {
-      "offset": 832636,
+      "offset": 856524,
       "length": 1777980,
       "count": 2345,
       "hash": "19d517f2f83dbdc2"
     },
     "2026-03": {
-      "offset": 2610617,
+      "offset": 2634505,
       "length": 234912,
       "count": 309,
       "hash": "c6b9b89515d36d1a"
     },
     "2026-02": {
-      "offset": 2845530,
+      "offset": 2869418,
       "length": 38664,
       "count": 53,
       "hash": "096c6e3ef70f709c"
     },
     "2026-01": {
-      "offset": 2884195,
+      "offset": 2908083,
       "length": 30037,
       "count": 41,
       "hash": "51de78e3327b9aa4"
     },
     "2025-12": {
-      "offset": 2914233,
+      "offset": 2938121,
       "length": 5381,
       "count": 8,
       "hash": "cdb4943ab2213ee3"
     },
     "2025-11": {
-      "offset": 2919615,
+      "offset": 2943503,
       "length": 2229,
       "count": 3,
       "hash": "7855e69339133b92"
     },
     "2025-10": {
-      "offset": 2921845,
+      "offset": 2945733,
       "length": 425,
       "count": 1,
       "hash": "34273a8ce1cc2e69"
     },
     "2025-08": {
-      "offset": 2922271,
+      "offset": 2946159,
       "length": 1375,
       "count": 2,
       "hash": "a4dd682dc4fa7bc6"
     },
     "2025-07": {
-      "offset": 2923647,
+      "offset": 2947535,
       "length": 1365,
       "count": 2,
       "hash": "0c699e76c870bb54"
     },
     "2025-06": {
-      "offset": 2925013,
+      "offset": 2948901,
       "length": 2831,
       "count": 4,
       "hash": "3580b93551f96235"
     },
     "2025-05": {
-      "offset": 2927845,
+      "offset": 2951733,
       "length": 2889,
       "count": 4,
       "hash": "1b2e2fe3e4834dc4"
     },
     "2025-04": {
-      "offset": 2930735,
+      "offset": 2954623,
       "length": 4467,
       "count": 5,
       "hash": "fa8eb0040617f151"
     },
     "2025-03": {
-      "offset": 2935203,
+      "offset": 2959091,
       "length": 3006,
       "count": 4,
       "hash": "e0e6eface30b4878"
     },
     "2023-03": {
-      "offset": 2938210,
+      "offset": 2962098,
       "length": 825,
       "count": 1,
       "hash": "ecfdf392992db323"
     },
     "2022-11": {
-      "offset": 2939036,
+      "offset": 2962924,
       "length": 492,
       "count": 1,
       "hash": "0b7709e3a538a074"

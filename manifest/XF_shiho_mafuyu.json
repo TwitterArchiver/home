@@ -2,86 +2,86 @@
   "repo": "XF_shiho_mafuyu",
   "account": "XF_shiho_mafuyu",
   "source": "https://twitterarchiver.github.io/XF_shiho_mafuyu/accounts/XF_shiho_mafuyu/wayback_snapshots/index.json",
-  "etag": "\"6b122fa1-16eef1\"",
-  "bytes": 1502961,
-  "generated": "2026-12-06T15:25:29Z",
+  "etag": "\"6b2d7bed-17c895\"",
+  "bytes": 1558677,
+  "generated": "2026-12-27T12:51:11Z",
   "range": true,
-  "total": 1804,
+  "total": 1870,
   "months": {
     "2026-12": {
       "offset": 1,
-      "length": 1939,
-      "count": 2,
-      "hash": "3fb1c1839d045171"
+      "length": 56923,
+      "count": 67,
+      "hash": "d8bb90904e5e01f4"
     },
     "2026-11": {
-      "offset": 1941,
-      "length": 44293,
-      "count": 49,
-      "hash": "da8fbbc37aaf4097"
+      "offset": 56925,
+      "length": 44960,
+      "count": 50,
+      "hash": "5b9484f062a08e57"
     },
     "2026-10": {
-      "offset": 46235,
-      "length": 173328,
+      "offset": 101886,
+      "length": 173393,
       "count": 207,
-      "hash": "7f49567a6d6d6c86"
+      "hash": "6d42ab1a5a3bdc14"
     },
     "2026-09": {
-      "offset": 219564,
+      "offset": 275280,
       "length": 102501,
       "count": 121,
       "hash": "02b0e129c141bb43"
     },
     "2026-08": {
-      "offset": 322066,
+      "offset": 377782,
       "length": 43676,
       "count": 52,
       "hash": "74c4357a34d586fe"
     },
     "2026-07": {
-      "offset": 365743,
+      "offset": 421459,
       "length": 392571,
       "count": 474,
       "hash": "1f11b22049b21229"
     },
     "2026-06": {
-      "offset": 758315,
+      "offset": 814031,
       "length": 551132,
       "count": 667,
       "hash": "3b7ecd30f234a864"
     },
     "2026-05": {
-      "offset": 1309448,
+      "offset": 1365164,
       "length": 184719,
       "count": 222,
       "hash": "ad5afda6abf9b6d0"
     },
     "2026-04": {
-      "offset": 1494168,
+      "offset": 1549884,
       "length": 5558,
       "count": 6,
       "hash": "d9f33e5457a8ef42"
     },
     "2026-03": {
-      "offset": 1499727,
+      "offset": 1555443,
       "length": 1036,
       "count": 1,
       "hash": "2e926d40dc733cc8"
     },
     "2024-10": {
-      "offset": 1500764,
+      "offset": 1556480,
       "length": 429,
       "count": 1,
       "hash": "619df729f32e73fc"
     },
     "2024-07": {
-      "offset": 1501194,
+      "offset": 1556910,
       "length": 438,
       "count": 1,
       "hash": "adaaac5b671ad0f5"
     },
     "2024-05": {
-      "offset": 1501633,
+      "offset": 1557349,
       "length": 1327,
       "count": 1,
       "hash": "6c4a5d5f17e665fb"

@@ -2,9 +2,9 @@
   "repo": "YLS69979546",
   "account": "YLS69979546",
   "source": "https://twitterarchiver.github.io/YLS69979546/accounts/YLS69979546/wayback_snapshots/index.json",
-  "etag": "\"6b123317-531778\"",
-  "bytes": 5445496,
-  "generated": "2026-12-06T15:25:35Z",
+  "etag": "\"6b2e3382-5317a3\"",
+  "bytes": 5445539,
+  "generated": "2026-12-27T12:51:15Z",
   "range": true,
   "total": 6310,
   "months": {
@@ -58,24 +58,24 @@
     },
     "2026-02": {
       "offset": 5248962,
-      "length": 161297,
+      "length": 161340,
       "count": 172,
-      "hash": "77da1862aa6231a4"
+      "hash": "c5675ed699469938"
     },
     "2026-01": {
-      "offset": 5410260,
+      "offset": 5410303,
       "length": 22407,
       "count": 27,
       "hash": "13edfab92cf2354f"
     },
     "2025-12": {
-      "offset": 5432668,
+      "offset": 5432711,
       "length": 12047,
       "count": 8,
       "hash": "dced383d8f6f638d"
     },
     "2025-10": {
-      "offset": 5444716,
+      "offset": 5444759,
       "length": 779,
       "count": 1,
       "hash": "02ad20e71d047672"

@@ -2,62 +2,74 @@
   "repo": "PriseTwinkle",
   "account": "PriseTwinkle",
   "source": "https://twitterarchiver.github.io/PriseTwinkle/accounts/PriseTwinkle/wayback_snapshots/index.json",
-  "etag": "\"6adba379-bdde7\"",
-  "bytes": 777703,
-  "generated": "2026-10-25T10:58:56Z",
+  "etag": "\"6b2a3b42-caab7\"",
+  "bytes": 830135,
+  "generated": "2026-12-27T12:50:48Z",
   "range": true,
-  "total": 848,
+  "total": 893,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 34349,
-      "count": 38,
-      "hash": "434e625c282d1a0c"
+      "length": 6809,
+      "count": 6,
+      "hash": "7698ac62935b4373"
+    },
+    "2026-11": {
+      "offset": 6811,
+      "length": 14287,
+      "count": 14,
+      "hash": "2bf1c4b6060649f1"
+    },
+    "2026-10": {
+      "offset": 21099,
+      "length": 59451,
+      "count": 63,
+      "hash": "29a1b8409b3d4607"
     },
     "2026-09": {
-      "offset": 34351,
-      "length": 181991,
+      "offset": 80551,
+      "length": 187630,
       "count": 198,
-      "hash": "aafc14608057e071"
+      "hash": "fabadfed25ac9733"
     },
     "2026-08": {
-      "offset": 216343,
-      "length": 127885,
+      "offset": 268182,
+      "length": 128478,
       "count": 135,
-      "hash": "b34d27221a748319"
+      "hash": "52b1ad8712495d40"
     },
     "2026-07": {
-      "offset": 344229,
+      "offset": 396661,
       "length": 35892,
       "count": 38,
       "hash": "771e5dda13a34b96"
     },
     "2026-06": {
-      "offset": 380122,
+      "offset": 432554,
       "length": 119324,
       "count": 130,
       "hash": "1b463f9bebcb87cb"
     },
     "2026-05": {
-      "offset": 499447,
+      "offset": 551879,
       "length": 275050,
       "count": 304,
       "hash": "4c81cc00692a2f1b"
     },
     "2026-04": {
-      "offset": 774498,
+      "offset": 826930,
       "length": 1673,
       "count": 3,
       "hash": "917fb8e0ac0b3898"
     },
     "2026-02": {
-      "offset": 776172,
+      "offset": 828604,
       "length": 873,
       "count": 1,
       "hash": "2561f72535a944bf"
     },
     "2015-07": {
-      "offset": 777046,
+      "offset": 829478,
       "length": 656,
       "count": 1,
       "hash": "084f9d9565f6d1ef"

@@ -2,77 +2,95 @@
   "repo": "Nijika_Dark2",
   "account": "Nijika_Dark2",
   "source": "https://twitterarchiver.github.io/Nijika_Dark2/accounts/Nijika_Dark2/wayback_snapshots/index.json",
-  "etag": "\"6ac5fd02-10c2df\"",
-  "bytes": 1098463,
-  "generated": "2026-10-11T12:27:28Z",
+  "etag": "\"6b29a656-16adf4\"",
+  "bytes": 1486324,
+  "generated": "2026-12-27T12:50:46Z",
   "range": true,
-  "total": 1272,
+  "total": 1751,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 37449,
-      "count": 45,
-      "hash": "ce6b7164370284b0"
+      "length": 130704,
+      "count": 161,
+      "hash": "98fce89a0133d911"
+    },
+    "2026-11": {
+      "offset": 130706,
+      "length": 127987,
+      "count": 157,
+      "hash": "fd4d95f241ffbb42"
+    },
+    "2026-10": {
+      "offset": 258694,
+      "length": 165919,
+      "count": 205,
+      "hash": "52ce9961e0fb6e86"
     },
     "2026-09": {
-      "offset": 37451,
+      "offset": 424614,
       "length": 561508,
       "count": 627,
       "hash": "677be4476c84f0b2"
     },
     "2026-08": {
-      "offset": 598960,
+      "offset": 986123,
       "length": 269741,
       "count": 323,
       "hash": "3f4dd2d1f43d912c"
     },
     "2026-07": {
-      "offset": 868702,
+      "offset": 1255865,
       "length": 115869,
       "count": 142,
       "hash": "aa88d16806bf52fe"
     },
     "2026-06": {
-      "offset": 984572,
+      "offset": 1371735,
       "length": 109651,
       "count": 129,
       "hash": "2e5b742b63368244"
     },
     "2026-05": {
-      "offset": 1094224,
+      "offset": 1481387,
       "length": 593,
       "count": 1,
       "hash": "1f7207d5c6e97c88"
     },
     "2026-03": {
-      "offset": 1094818,
+      "offset": 1481981,
       "length": 1009,
       "count": 1,
       "hash": "248113b7282fbe84"
     },
     "2026-01": {
-      "offset": 1095828,
+      "offset": 1482991,
       "length": 1019,
       "count": 1,
       "hash": "628e9d935020b60f"
     },
     "2025-05": {
-      "offset": 1096848,
+      "offset": 1484011,
       "length": 489,
       "count": 1,
       "hash": "860764c4e1f6aca3"
     },
     "2023-12": {
-      "offset": 1097338,
+      "offset": 1484501,
       "length": 645,
       "count": 1,
       "hash": "c2cb2df11f286f7a"
     },
     "2023-01": {
-      "offset": 1097984,
+      "offset": 1485147,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"
+    },
+    "2022-11": {
+      "offset": 1485626,
+      "length": 697,
+      "count": 1,
+      "hash": "2e606425fff7b15c"
     }
   }
 }

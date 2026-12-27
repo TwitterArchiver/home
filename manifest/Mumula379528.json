@@ -2,80 +2,92 @@
   "repo": "Mumula379528",
   "account": "Mumula379528",
   "source": "https://twitterarchiver.github.io/Mumula379528/accounts/Mumula379528/wayback_snapshots/index.json",
-  "etag": "\"6ada57a4-1ee937\"",
-  "bytes": 2025783,
-  "generated": "2026-10-25T10:58:44Z",
+  "etag": "\"6b28ebbc-1f18ee\"",
+  "bytes": 2037998,
+  "generated": "2026-12-27T12:50:42Z",
   "range": true,
-  "total": 2461,
+  "total": 2476,
   "months": {
-    "2026-09": {
+    "2026-12": {
       "offset": 1,
+      "length": 3729,
+      "count": 4,
+      "hash": "8b1377ace1c5dac0"
+    },
+    "2026-10": {
+      "offset": 3731,
+      "length": 8484,
+      "count": 11,
+      "hash": "00b6b36dc4505baa"
+    },
+    "2026-09": {
+      "offset": 12216,
       "length": 20961,
       "count": 24,
       "hash": "c648b9e0c365c64f"
     },
     "2026-08": {
-      "offset": 20963,
+      "offset": 33178,
       "length": 41127,
       "count": 53,
       "hash": "201840aea6456ae6"
     },
     "2026-07": {
-      "offset": 62091,
+      "offset": 74306,
       "length": 420269,
       "count": 530,
       "hash": "50766daada936344"
     },
     "2026-06": {
-      "offset": 482361,
+      "offset": 494576,
       "length": 10934,
       "count": 15,
       "hash": "7109fdc30be8fd92"
     },
     "2026-05": {
-      "offset": 493296,
+      "offset": 505511,
       "length": 59232,
       "count": 77,
       "hash": "fde0210b9b7816b3"
     },
     "2026-04": {
-      "offset": 552529,
+      "offset": 564744,
       "length": 430028,
       "count": 517,
       "hash": "9fdbe4b7b0f81f8a"
     },
     "2026-03": {
-      "offset": 982558,
+      "offset": 994773,
       "length": 177520,
       "count": 220,
       "hash": "c43089c505961d5d"
     },
     "2026-02": {
-      "offset": 1160079,
+      "offset": 1172294,
       "length": 1887,
       "count": 2,
       "hash": "cfda3244adb135b2"
     },
     "2026-01": {
-      "offset": 1161967,
+      "offset": 1174182,
       "length": 635606,
       "count": 767,
       "hash": "d8568d298ab5002a"
     },
     "2025-12": {
-      "offset": 1797574,
+      "offset": 1809789,
       "length": 166612,
       "count": 197,
       "hash": "c693efb06ec398e0"
     },
     "2025-11": {
-      "offset": 1964187,
+      "offset": 1976402,
       "length": 61148,
       "count": 58,
       "hash": "983aa2d178fed372"
     },
     "2025-07": {
-      "offset": 2025336,
+      "offset": 2037551,
       "length": 446,
       "count": 1,
       "hash": "2b88e365a4907736"

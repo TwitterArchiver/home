@@ -2,44 +2,62 @@
   "repo": "PinkCatLoveSky",
   "account": "PinkCatLoveSky",
   "source": "https://twitterarchiver.github.io/PinkCatLoveSky/accounts/PinkCatLoveSky/wayback_snapshots/index.json",
-  "etag": "\"6adb0f33-830e80\"",
-  "bytes": 8588928,
-  "generated": "2026-10-25T10:58:58Z",
+  "etag": "\"6b2a4684-aeccf0\"",
+  "bytes": 11455728,
+  "generated": "2026-12-27T12:50:50Z",
   "range": true,
-  "total": 10983,
+  "total": 14595,
   "months": {
-    "2026-09": {
+    "2026-12": {
       "offset": 1,
-      "length": 1725430,
-      "count": 2159,
-      "hash": "e6aed770cafdb685"
+      "length": 1094308,
+      "count": 1385,
+      "hash": "85c0808cf16faf79"
+    },
+    "2026-11": {
+      "offset": 1094310,
+      "length": 452965,
+      "count": 582,
+      "hash": "ece86b53d68f97c7"
+    },
+    "2026-10": {
+      "offset": 1547276,
+      "length": 1263327,
+      "count": 1574,
+      "hash": "561c62cd7f6649e8"
+    },
+    "2026-09": {
+      "offset": 2810604,
+      "length": 1780954,
+      "count": 2229,
+      "hash": "61dcd2cbed68e29f"
     },
     "2026-08": {
-      "offset": 1725432,
-      "length": 5032521,
-      "count": 6480,
-      "hash": "2b035d0967ed1140"
+      "offset": 4591559,
+      "length": 5033194,
+      "count": 6481,
+      "hash": "6869cff85e2ad2af"
     },
     "2026-07": {
-      "offset": 6757954,
+      "offset": 9624754,
       "length": 1828141,
       "count": 2341,
       "hash": "2f4755fb98bccdb2"
     },
     "2026-06": {
-      "offset": 8586096,
+      "offset": 11452896,
       "length": 1205,
       "count": 1,
       "hash": "ebafc7dd5c934892"
     },
     "2026-04": {
-      "offset": 8587302,
+      "offset": 11454102,
       "length": 1146,
       "count": 1,
       "hash": "81cd9ab81e9bfdf2"
     },
     "2023-01": {
-      "offset": 8588449,
+      "offset": 11455249,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"

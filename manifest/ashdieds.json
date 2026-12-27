@@ -2,68 +2,68 @@
   "repo": "ashdieds",
   "account": "ashdieds",
   "source": "https://twitterarchiver.github.io/ashdieds/accounts/ashdieds/wayback_snapshots/index.json",
-  "etag": "\"6b148922-5fc45\"",
-  "bytes": 392261,
-  "generated": "2026-12-06T15:25:48Z",
+  "etag": "\"6b300c36-6581a\"",
+  "bytes": 415770,
+  "generated": "2026-12-27T12:51:23Z",
   "range": true,
-  "total": 433,
+  "total": 458,
   "months": {
     "2026-12": {
       "offset": 1,
-      "length": 34147,
-      "count": 34,
-      "hash": "0b6ab2326f0a0a49"
+      "length": 56945,
+      "count": 58,
+      "hash": "4680aef099067d6f"
     },
     "2026-11": {
-      "offset": 34149,
+      "offset": 56947,
       "length": 39932,
       "count": 44,
       "hash": "0afc1c4cfb6bf315"
     },
     "2026-10": {
-      "offset": 74082,
-      "length": 760,
-      "count": 1,
-      "hash": "bc8d77b9368d168e"
+      "offset": 96880,
+      "length": 1471,
+      "count": 2,
+      "hash": "39dded4eac49bf55"
     },
     "2026-09": {
-      "offset": 74843,
+      "offset": 98352,
       "length": 8063,
       "count": 8,
       "hash": "d6363664606d20f4"
     },
     "2026-08": {
-      "offset": 82907,
+      "offset": 106416,
       "length": 2097,
       "count": 3,
       "hash": "ccbbba0b1692cff5"
     },
     "2026-07": {
-      "offset": 85005,
+      "offset": 108514,
       "length": 14746,
       "count": 18,
       "hash": "3c324f0d197cf90c"
     },
     "2026-06": {
-      "offset": 99752,
+      "offset": 123261,
       "length": 271249,
       "count": 298,
       "hash": "7f83ab99f91ad26d"
     },
     "2026-05": {
-      "offset": 371002,
+      "offset": 394511,
       "length": 19872,
       "count": 25,
       "hash": "d8390151a84b4425"
     },
     "2025-02": {
-      "offset": 390875,
+      "offset": 414384,
       "length": 906,
       "count": 1,
       "hash": "8bfa37d908c22b84"
     },
     "2023-01": {
-      "offset": 391782,
+      "offset": 415291,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"

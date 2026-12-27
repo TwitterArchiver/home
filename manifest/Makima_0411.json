@@ -2,47 +2,65 @@
   "repo": "Makima_0411",
   "account": "Makima_0411",
   "source": "https://twitterarchiver.github.io/Makima_0411/accounts/Makima_0411/wayback_snapshots/index.json",
-  "etag": "\"6ad909b1-27574e\"",
-  "bytes": 2578254,
-  "generated": "2026-10-25T10:58:39Z",
+  "etag": "\"6b282034-2a421d\"",
+  "bytes": 2769437,
+  "generated": "2026-12-27T12:50:38Z",
   "range": true,
-  "total": 3159,
+  "total": 3391,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 423761,
-      "count": 527,
-      "hash": "a99d61282cc460b0"
+      "length": 11172,
+      "count": 14,
+      "hash": "5c3b14f201ac6636"
+    },
+    "2026-11": {
+      "offset": 11174,
+      "length": 130266,
+      "count": 158,
+      "hash": "9aba96756b602f9b"
+    },
+    "2026-10": {
+      "offset": 141441,
+      "length": 473025,
+      "count": 586,
+      "hash": "3a0852256fba9a8b"
     },
     "2026-09": {
-      "offset": 423763,
+      "offset": 614467,
       "length": 1253415,
       "count": 1561,
       "hash": "a332bd3681237f57"
     },
     "2026-08": {
-      "offset": 1677179,
+      "offset": 1867883,
       "length": 898780,
       "count": 1068,
       "hash": "c9aa964b96ce7f1e"
     },
     "2026-06": {
-      "offset": 2575960,
+      "offset": 2766664,
       "length": 1091,
       "count": 1,
       "hash": "0b02e5755fafdd38"
     },
     "2026-05": {
-      "offset": 2577052,
+      "offset": 2767756,
       "length": 737,
       "count": 1,
       "hash": "01837208ee6d33f6"
     },
     "2025-10": {
-      "offset": 2577790,
+      "offset": 2768494,
       "length": 463,
       "count": 1,
       "hash": "80966665c9e4e558"
+    },
+    "2023-01": {
+      "offset": 2768958,
+      "length": 478,
+      "count": 1,
+      "hash": "87b1c55a778d9019"
     }
   }
 }

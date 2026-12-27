@@ -2,50 +2,62 @@
   "repo": "Lomyral896444",
   "account": "Lomyral896444",
   "source": "https://twitterarchiver.github.io/Lomyral896444/accounts/Lomyral896444/wayback_snapshots/index.json",
-  "etag": "\"6ad90702-1aef3b\"",
-  "bytes": 1765179,
-  "generated": "2026-10-25T10:58:33Z",
+  "etag": "\"6b2821a4-1d4f52\"",
+  "bytes": 1920850,
+  "generated": "2026-12-27T12:50:35Z",
   "range": true,
-  "total": 2189,
+  "total": 2379,
   "months": {
-    "2026-10": {
+    "2026-12": {
       "offset": 1,
-      "length": 41633,
-      "count": 51,
-      "hash": "1b3992b8fd2f963c"
+      "length": 1024,
+      "count": 1,
+      "hash": "ec64b56befa8c7b6"
+    },
+    "2026-11": {
+      "offset": 1026,
+      "length": 73481,
+      "count": 87,
+      "hash": "e6ad9637b8f1ff1a"
+    },
+    "2026-10": {
+      "offset": 74508,
+      "length": 122272,
+      "count": 152,
+      "hash": "338c848c08172200"
     },
     "2026-09": {
-      "offset": 41635,
+      "offset": 196781,
       "length": 56390,
       "count": 70,
       "hash": "1ea7a20674d64d60"
     },
     "2026-08": {
-      "offset": 98026,
+      "offset": 253172,
       "length": 178989,
       "count": 215,
       "hash": "cbdaa7e5bcd8fb4b"
     },
     "2026-07": {
-      "offset": 277016,
+      "offset": 432162,
       "length": 227709,
       "count": 282,
       "hash": "4357f87f1d7d0482"
     },
     "2026-06": {
-      "offset": 504726,
+      "offset": 659872,
       "length": 1258308,
       "count": 1567,
       "hash": "842084019ce07ad6"
     },
     "2026-05": {
-      "offset": 1763035,
-      "length": 1604,
-      "count": 3,
-      "hash": "9b6b42f18b219a7c"
+      "offset": 1918181,
+      "length": 2129,
+      "count": 4,
+      "hash": "f5b6f14583517f1a"
     },
     "2022-04": {
-      "offset": 1764640,
+      "offset": 1920311,
       "length": 538,
       "count": 1,
       "hash": "384497dafb8415ca"

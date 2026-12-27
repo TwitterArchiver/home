@@ -2,86 +2,86 @@
   "repo": "YangDowond",
   "account": "YangDowond",
   "source": "https://twitterarchiver.github.io/YangDowond/accounts/YangDowond/wayback_snapshots/index.json",
-  "etag": "\"6b133755-20875d\"",
-  "bytes": 2131805,
-  "generated": "2026-12-06T15:25:37Z",
+  "etag": "\"6b2e3698-2087f3\"",
+  "bytes": 2131955,
+  "generated": "2026-12-27T12:51:16Z",
   "range": true,
   "total": 2210,
   "months": {
     "2026-11": {
       "offset": 1,
-      "length": 282529,
+      "length": 282614,
       "count": 282,
-      "hash": "bb1b732a455a2d6b"
+      "hash": "5b6746b9b8cdb563"
     },
     "2026-10": {
-      "offset": 282531,
-      "length": 454211,
+      "offset": 282616,
+      "length": 454276,
       "count": 475,
-      "hash": "2ed0d97060021b0d"
+      "hash": "d6473ec9fb0e9770"
     },
     "2026-09": {
-      "offset": 736743,
+      "offset": 736893,
       "length": 574526,
       "count": 606,
       "hash": "21b23741958a342a"
     },
     "2026-08": {
-      "offset": 1311270,
+      "offset": 1311420,
       "length": 536294,
       "count": 542,
       "hash": "2e84bb4840d64877"
     },
     "2026-07": {
-      "offset": 1847565,
+      "offset": 1847715,
       "length": 161231,
       "count": 179,
       "hash": "db2aae63cf818572"
     },
     "2026-06": {
-      "offset": 2008797,
+      "offset": 2008947,
       "length": 77986,
       "count": 79,
       "hash": "4b57cb8c2aac6b9e"
     },
     "2026-05": {
-      "offset": 2086784,
+      "offset": 2086934,
       "length": 27573,
       "count": 28,
       "hash": "4c07f81373e45ab6"
     },
     "2026-04": {
-      "offset": 2114358,
+      "offset": 2114508,
       "length": 6651,
       "count": 7,
       "hash": "92397b30ccd2b219"
     },
     "2026-02": {
-      "offset": 2121010,
+      "offset": 2121160,
       "length": 5873,
       "count": 6,
       "hash": "b175ad6d5e197802"
     },
     "2025-11": {
-      "offset": 2126884,
+      "offset": 2127034,
       "length": 3064,
       "count": 3,
       "hash": "ea100d50b987319f"
     },
     "2025-10": {
-      "offset": 2129949,
+      "offset": 2130099,
       "length": 855,
       "count": 1,
       "hash": "f987076c160e61c5"
     },
     "2025-09": {
-      "offset": 2130805,
+      "offset": 2130955,
       "length": 482,
       "count": 1,
       "hash": "e69663760b0af7e1"
     },
     "2021-07": {
-      "offset": 2131288,
+      "offset": 2131438,
       "length": 516,
       "count": 1,
       "hash": "f86fc6a0e68faad5"

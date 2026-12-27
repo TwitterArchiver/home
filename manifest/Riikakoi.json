@@ -2,9 +2,9 @@
   "repo": "Riikakoi",
   "account": "Riikakoi",
   "source": "https://twitterarchiver.github.io/Riikakoi/accounts/Riikakoi/wayback_snapshots/index.json",
-  "etag": "\"6ac00350-fd75f\"",
-  "bytes": 1038175,
-  "generated": "2026-10-04T11:58:52Z",
+  "etag": "\"6b2aded2-fd78a\"",
+  "bytes": 1038218,
+  "generated": "2026-12-27T12:50:52Z",
   "range": true,
   "total": 1287,
   "months": {
@@ -136,24 +136,24 @@
     },
     "2024-08": {
       "offset": 609102,
-      "length": 133040,
+      "length": 133083,
       "count": 167,
-      "hash": "c9f7af0a40c8b573"
+      "hash": "864d3f44e89e1a10"
     },
     "2024-07": {
-      "offset": 742143,
+      "offset": 742186,
       "length": 262123,
       "count": 332,
       "hash": "feb6d03a3c0cbbd2"
     },
     "2024-06": {
-      "offset": 1004267,
+      "offset": 1004310,
       "length": 33442,
       "count": 42,
       "hash": "e33a2f3a3e6fccfb"
     },
     "2024-03": {
-      "offset": 1037710,
+      "offset": 1037753,
       "length": 464,
       "count": 1,
       "hash": "ee7e3ea8feac2165"

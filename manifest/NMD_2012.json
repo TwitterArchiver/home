@@ -2,68 +2,80 @@
   "repo": "NMD_2012",
   "account": "NMD_2012",
   "source": "https://twitterarchiver.github.io/NMD_2012/accounts/NMD_2012/wayback_snapshots/index.json",
-  "etag": "\"6aa25cf6-1afe00\"",
-  "bytes": 1768960,
-  "generated": "2026-09-13T11:20:36Z",
+  "etag": "\"6b29a341-1b3f38\"",
+  "bytes": 1785656,
+  "generated": "2026-12-27T12:50:44Z",
   "range": true,
-  "total": 2224,
+  "total": 2242,
   "months": {
-    "2026-08": {
+    "2026-12": {
       "offset": 1,
-      "length": 307354,
+      "length": 2924,
+      "count": 4,
+      "hash": "683ea49b97634dac"
+    },
+    "2026-11": {
+      "offset": 2926,
+      "length": 11033,
+      "count": 14,
+      "hash": "5d91a9a380c28b8d"
+    },
+    "2026-08": {
+      "offset": 13960,
+      "length": 308920,
       "count": 397,
-      "hash": "4210f852eef87c58"
+      "hash": "7c7f0f7f2669467e"
     },
     "2026-07": {
-      "offset": 307356,
-      "length": 508683,
+      "offset": 322881,
+      "length": 509854,
       "count": 635,
-      "hash": "4c8806102ed0d8c0"
+      "hash": "594035bcd7b9bc95"
     },
     "2026-06": {
-      "offset": 816040,
+      "offset": 832736,
       "length": 893086,
       "count": 1118,
       "hash": "91a9172a32ce81a3"
     },
     "2026-05": {
-      "offset": 1709127,
+      "offset": 1725823,
       "length": 56684,
       "count": 68,
       "hash": "2b685951d63ddf5e"
     },
     "2026-04": {
-      "offset": 1765812,
+      "offset": 1782508,
       "length": 631,
       "count": 1,
       "hash": "73e72cf8f48ec2da"
     },
     "2026-03": {
-      "offset": 1766444,
+      "offset": 1783140,
       "length": 527,
       "count": 1,
       "hash": "1069c0e51450daaa"
     },
     "2025-02": {
-      "offset": 1766972,
+      "offset": 1783668,
       "length": 458,
       "count": 1,
       "hash": "fe1d4eabfbdbbc01"
     },
     "2023-01": {
-      "offset": 1767431,
+      "offset": 1784127,
       "length": 478,
       "count": 1,
       "hash": "87b1c55a778d9019"
     },
     "2021-10": {
-      "offset": 1767910,
+      "offset": 1784606,
       "length": 512,
       "count": 1,
       "hash": "d975d1d7d4cdcc9b"
     },
     "2018-10": {
-      "offset": 1768423,
+      "offset": 1785119,
       "length": 536,
       "count": 1,
       "hash": "d841c712dd9928bb"
